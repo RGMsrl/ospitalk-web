@@ -4,7 +4,10 @@
 2. ogni link interno (href/src che iniziano con /) porta a un file esistente, e le ancore #id esistono;
 3. pagine con hreflang: 11 lingue + x-default, codici giusti, canonical verso sé stessa, reciprocità;
 4. prezzi, numero, link WhatsApp, email e accesso identici in tutte le home (e nelle pagine per struttura);
-5. ogni file di stringhe ha esattamente le stesse chiavi dell'inglese.
+5. listino per unità e risposte incluse: stessi importi e stesse quote della pagina italiana in ogni lingua,
+   nessun importo fuori listino, tabella uguale ai valori di build.py (anche nella home italiana e in llms.txt);
+6. conversazioni d'esempio: stessi interlocutori nello stesso ordine in tutte le lingue;
+7. ogni file di stringhe ha esattamente le stesse chiavi dell'inglese.
 Esce con codice 1 se qualcosa non va."""
 import html.parser
 import importlib.util
@@ -13,6 +16,7 @@ import pathlib
 import re
 import sys
 import xml.etree.ElementTree as ET
+from collections import Counter
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "_i18n"))
@@ -187,7 +191,62 @@ for code in [l[0] for l in build.LANGS]:
                 err(f"{rel}: numeri mancanti {nums}")
             facts[code] = {m: text.count(m) for m in MUST}
 
-# 5. chiavi delle stringhe
+# 5. listino: prezzi e quote identici in tutte le lingue
+AMOUNT = re.compile(r"€\d+(?:,\d\d)?")
+EXTRA = [build.euro(extra) for _, extra, _ in build.PLANS.values()]
+PACK = "€19"  # pacchetto di 300 risposte
+TABLE = [build.plan_values(plan, units) for _, units in build.UNIT_ROWS for plan in build.PLANS]
+LISTINO = {price for price, _ in TABLE} | set(EXTRA) | {PACK}
+QUOTAS = [str(build.MONTHLY_REPLIES), str(build.EXTRA_UNIT_REPLIES), "300", "80%", "100%"]
+
+
+def visible(rel):
+    return re.sub(r"<script.*?</script>|<[^>]+>", " ", (ROOT / rel).read_text(), flags=re.S)
+
+
+n_prices = 0
+for page in build.PAGES:
+    reference = Counter(AMOUNT.findall(visible(build.path("it", page).lstrip("/") + "index.html")))
+    for code in build.CODES:
+        rel = build.path(code, page).lstrip("/") + "index.html"
+        if rel not in parsed:
+            continue
+        text = visible(rel)
+        amounts = Counter(AMOUNT.findall(text))
+        n_prices += sum(amounts.values())
+        if amounts != reference:
+            err(f"{rel}: importi diversi dall'italiano {dict((amounts - reference) + (reference - amounts))}")
+        if set(amounts) - LISTINO:
+            err(f"{rel}: importi fuori listino {sorted(set(amounts) - LISTINO)}")
+        if set(EXTRA) - set(amounts):
+            err(f"{rel}: manca il prezzo per unità {sorted(set(EXTRA) - set(amounts))}")
+        if page == "":
+            missing = [q for q in QUOTAS if not re.search(rf"(?<!\d){re.escape(q)}(?!\d)", text)]
+            if missing or PACK not in amounts:
+                err(f"{rel}: mancano le quote {missing or [PACK]}")
+            body = re.search(r'<table class="units-table">.*?</table>', (ROOT / rel).read_text(), re.S)
+            cells = re.findall(r"<td><strong>(€[\d,]+)</strong><span>\D*(\d+)\D*</span></td>", body.group() if body else "")
+            if [(p, int(r)) for p, r in cells] != TABLE:
+                err(f"{rel}: tabella dei prezzi per unità diversa dal listino")
+llms = (ROOT / "llms.txt").read_text()
+if set(AMOUNT.findall(llms)) != LISTINO:
+    err(f"llms.txt: importi {sorted(set(AMOUNT.findall(llms)) ^ LISTINO)} diversi dal listino")
+
+# 6. conversazioni d'esempio
+chats = json.loads((ROOT / "_i18n" / "chats.json").read_text())
+shape = {c: {p: {side: [who for who, _ in talk] for side, talk in sides.items()} for p, sides in v.items()} for c, v in chats.items()}
+for code in build.CODES:
+    if shape.get(code) != shape["it"]:
+        err(f"chats.json: conversazioni {code} diverse dall'italiano")
+for page, sides in chats["it"].items():
+    it_text = html.unescape(re.sub(r"<[^>]+>", "\n", (ROOT / page / "index.html").read_text()))
+    for talk in sides.values():
+        for _, message in talk:
+            for line in filter(None, message.split("\n")):
+                if line not in it_text:
+                    err(f"{page}index.html: frase d'esempio diversa da chats.json: {line[:60]}")
+
+# 7. chiavi delle stringhe
 def keys(obj, prefix=""):
     out = set()
     if isinstance(obj, dict):
@@ -206,6 +265,7 @@ for f in sorted((ROOT / "_i18n" / "strings").glob("*.py")):
         err(f"stringhe {f.stem}: mancano {sorted(en_keys - k)[:8]} in più {sorted(k - en_keys)[:8]}")
 
 print(f"Pagine HTML controllate: {len(pages)} · link interni: {n_links} · pagine con hreflang: {n_hreflang} · URL in sitemap: {len(locs)}")
+print(f"Importi confrontati con il listino: {n_prices}")
 print("Occorrenze dei dati fissi per home:")
 for code, d in facts.items():
     print(f"  {code}: " + ", ".join(f"{k.split('?')[0][-22:]}×{v}" for k, v in d.items()))
