@@ -102,15 +102,15 @@
    "host": [
     [
      "c",
-     "Nuovo compito #4 per Le stanze del porto:\nAccoglienza · Camera 2 · arrivo 12/06/2027 · Rossi\nRispondi PRESO #4 per prenderlo in carico, FATTO #4 quando hai finito."
+     "Nuova richiesta #7 · Le stanze del porto · Camera 2\nLate check-out · 13/06/2027 · 12:00\nOspite: Rossi\nRispondi SI 7, NO 7 oppure ALTERNATIVA 7 <proposta> (o rispondi citando questo messaggio)."
     ],
     [
      "k",
-     "PRESO #4"
+     "SI 7"
     ],
     [
      "c",
-     "Preso: #4. Quando hai finito scrivi FATTO #4."
+     "Fatto: richiesta #7 confermata. Lo comunico all'ospite."
     ],
     [
      "h",
@@ -284,15 +284,15 @@
    "host": [
     [
      "c",
-     "New task #4 for Le stanze del porto:\nWelcome · Room 2 · arrival 12/06/2027 · Rossi\nReply PRESO #4 to take it, FATTO #4 when you are done."
+     "New request #7 · Le stanze del porto · Room 2\nLate check-out · 13/06/2027 · 12:00\nGuest: Rossi\nReply SI 7, NO 7 or ALTERNATIVA 7 <proposal> (or reply quoting this message)."
     ],
     [
      "k",
-     "PRESO #4"
+     "SI 7"
     ],
     [
      "c",
-     "Taken: #4. When you are done, write FATTO #4."
+     "Done: request #7 confirmed. I'll tell the guest."
     ],
     [
      "h",
@@ -466,15 +466,15 @@
    "host": [
     [
      "c",
-     "Neue Aufgabe #4 für Le stanze del porto:\nEmpfang · Zimmer 2 · Anreise 12.06.2027 · Rossi\nAntworten Sie PRESO #4, um sie zu übernehmen, und FATTO #4, wenn Sie fertig sind."
+     "Neue Anfrage #7 · Le stanze del porto · Zimmer 2\nSpäter Check-out · 13.06.2027 · 12:00\nGast: Rossi\nAntworten Sie SI 7, NO 7 oder ALTERNATIVA 7 <Vorschlag> (oder antworten Sie mit Zitat dieser Nachricht)."
     ],
     [
      "k",
-     "PRESO #4"
+     "SI 7"
     ],
     [
      "c",
-     "Übernommen: #4. Wenn Sie fertig sind, schreiben Sie FATTO #4."
+     "Erledigt: Anfrage #7 bestätigt. Ich sage es dem Gast."
     ],
     [
      "h",
@@ -648,15 +648,15 @@
    "host": [
     [
      "c",
-     "Nouvelle tâche #4 pour Le stanze del porto :\nAccueil · Chambre 2 · arrivée 12/06/2027 · Rossi\nRépondez PRESO #4 pour la prendre en charge, FATTO #4 quand c'est fait."
+     "Nouvelle demande #7 · Le stanze del porto · Chambre 2\nDépart tardif · 13/06/2027 · 12:00\nClient : Rossi\nRépondez SI 7, NO 7 ou ALTERNATIVA 7 <proposition> (ou répondez en citant ce message)."
     ],
     [
      "k",
-     "PRESO #4"
+     "SI 7"
     ],
     [
      "c",
-     "Pris : #4. Quand c'est fait, écrivez FATTO #4."
+     "C'est fait : demande #7 confirmée. Je préviens le client."
     ],
     [
      "h",
@@ -830,15 +830,15 @@
    "host": [
     [
      "c",
-     "Nueva tarea #4 para Le stanze del porto:\nRecepción · Habitación 2 · llegada 12/06/2027 · Rossi\nResponde PRESO #4 para aceptarla y FATTO #4 cuando termines."
+     "Nueva petición #7 · Le stanze del porto · Habitación 2\nLate check-out · 13/06/2027 · 12:00\nHuésped: Rossi\nResponde SI 7, NO 7 o ALTERNATIVA 7 <propuesta> (o responde citando este mensaje)."
     ],
     [
      "k",
-     "PRESO #4"
+     "SI 7"
     ],
     [
      "c",
-     "Aceptada: #4. Cuando termines escribe FATTO #4."
+     "Hecho: petición #7 confirmada. Se lo comunico al huésped."
     ],
     [
      "h",
@@ -1012,15 +1012,15 @@
    "host": [
     [
      "c",
-     "Nova tarefa #4 para Le stanze del porto:\nReceção · Quarto 2 · chegada 12/06/2027 · Rossi\nResponda PRESO #4 para a aceitar e FATTO #4 quando terminar."
+     "Novo pedido #7 · Le stanze del porto · Quarto 2\nLate check-out · 13/06/2027 · 12:00\nHóspede: Rossi\nResponda SI 7, NO 7 ou ALTERNATIVA 7 <proposta> (ou responda citando esta mensagem)."
     ],
     [
      "k",
-     "PRESO #4"
+     "SI 7"
     ],
     [
      "c",
-     "Aceite: #4. Quando terminar escreva FATTO #4."
+     "Feito: pedido #7 confirmado. Vou informar o hóspede."
     ],
     [
      "h",
@@ -1194,15 +1194,15 @@
    "host": [
     [
      "c",
-     "Nieuwe taak #4 voor Le stanze del porto:\nOntvangst · Kamer 2 · aankomst 12-06-2027 · Rossi\nAntwoord PRESO #4 om hem op te pakken en FATTO #4 als u klaar bent."
+     "Nieuw verzoek #7 · Le stanze del porto · Kamer 2\nLate check-out · 13-06-2027 · 12:00\nGast: Rossi\nAntwoord SI 7, NO 7 of ALTERNATIVA 7 <voorstel> (of antwoord met een citaat van dit bericht)."
     ],
     [
      "k",
-     "PRESO #4"
+     "SI 7"
     ],
     [
      "c",
-     "Opgepakt: #4. Als u klaar bent, schrijf FATTO #4."
+     "Gedaan: verzoek #7 bevestigd. Ik laat het de gast weten."
     ],
     [
      "h",
@@ -1376,15 +1376,15 @@
    "host": [
     [
      "c",
-     "Nowe zadanie #4 dla Le stanze del porto:\nPrzyjęcie · Pokój 2 · przyjazd 12.06.2027 · Rossi\nOdpowiedz PRESO #4, aby je przyjąć, i FATTO #4, gdy skończysz."
+     "Nowa prośba #7 · Le stanze del porto · Pokój 2\nPóźne wymeldowanie · 13.06.2027 · 12:00\nGość: Rossi\nOdpowiedz SI 7, NO 7 lub ALTERNATIVA 7 <propozycja> (albo odpowiedz, cytując tę wiadomość)."
     ],
     [
      "k",
-     "PRESO #4"
+     "SI 7"
     ],
     [
      "c",
-     "Przyjęte: #4. Gdy skończysz, napisz FATTO #4."
+     "Gotowe: prośba #7 potwierdzona. Przekażę to gościowi."
     ],
     [
      "h",
@@ -1558,15 +1558,15 @@
    "host": [
     [
      "c",
-     "Le stanze del porto 的新任务 #4：\n接待 · 2 号房 · 入住 2027年6月12日 · Rossi\n回复 PRESO #4 接受任务，完成后回复 FATTO #4。"
+     "新请求 #7 · Le stanze del porto · 2 号房\n延迟退房 · 2027年6月13日 · 12:00\n客人：Rossi\n回复 SI 7、NO 7 或 ALTERNATIVA 7 <建议>（或引用此消息回复）。"
     ],
     [
      "k",
-     "PRESO #4"
+     "SI 7"
     ],
     [
      "c",
-     "已接受：#4。完成后请发送 FATTO #4。"
+     "已完成：请求 #7 已确认。我会告知客人。"
     ],
     [
      "h",
@@ -1740,15 +1740,15 @@
    "host": [
     [
      "c",
-     "Le stanze del porto の新しいタスク #4：\nお出迎え · 2号室 · 到着 2027年6月12日 · Rossi\n引き受ける場合は PRESO #4、完了したら FATTO #4 と返信してください。"
+     "新しいリクエスト #7 · Le stanze del porto · 2号室\nレイトチェックアウト · 2027年6月13日 · 12:00\nゲスト：Rossi\nSI 7、NO 7 または ALTERNATIVA 7 <提案> と返信してください（このメッセージを引用して返信も可）。"
     ],
     [
      "k",
-     "PRESO #4"
+     "SI 7"
     ],
     [
      "c",
-     "引き受けました：#4。完了したら FATTO #4 と送信してください。"
+     "完了：リクエスト #7 確定。ゲストに伝えます。"
     ],
     [
      "h",
@@ -1922,15 +1922,15 @@
    "host": [
     [
      "c",
-     "Новое задание #4 для Le stanze del porto:\nВстреча · Номер 2 · заезд 12.06.2027 · Rossi\nОтветьте PRESO #4, чтобы взять его, и FATTO #4, когда закончите."
+     "Новый запрос #7 · Le stanze del porto · Номер 2\nПоздний выезд · 13.06.2027 · 12:00\nГость: Rossi\nОтветьте SI 7, NO 7 или ALTERNATIVA 7 <предложение> (или ответьте с цитатой этого сообщения)."
     ],
     [
      "k",
-     "PRESO #4"
+     "SI 7"
     ],
     [
      "c",
-     "Принято: #4. Когда закончите, напишите FATTO #4."
+     "Готово: запрос #7 подтверждён. Я сообщу гостю."
     ],
     [
      "h",

@@ -9,7 +9,7 @@
 - L'host non riceve il numero di telefono dell'ospite: vede il nome del profilo WhatsApp oppure "Ospite n." con un numero progressivo.
 - Se l'assistente non conosce la risposta, la domanda arriva all'host su WhatsApp; la risposta dell'host viene consegnata all'ospite e può essere salvata per le volte successive.
 - Ogni camera o unità può avere la propria pagina e il proprio QR. I codici di accesso vanno solo all'ospite di un soggiorno confermato e riconosciuto dall'host, di persona o in videochiamata.
-- Le richieste (cena, attività, late check-out, transfer, culla, deposito bagagli, prodotti) si inviano in chat e valgono solo dopo la conferma dell'host. Pulizie, accoglienza e richieste possono andare a un massimo di 3 collaboratori.
+- Le richieste (cena, attività, late check-out, transfer, culla, deposito bagagli, prodotti) si inviano in chat e valgono solo dopo la conferma dell'host. Le pulizie affidate dall'host e le richieste degli ospiti possono andare a un massimo di 3 collaboratori; chi accoglie vede in chat gli arrivi di oggi.
 - Agriturismi: menu del giorno pubblicato dopo la conferma dell'host; sugli allergeni riporta solo ciò che l'host ha scritto, senza deduzioni.
 - L'Area servizi web serve a configurare servizi extra a pagamento (transfer, colazione, late check-out).
 - Durante la configurazione chiede il CIN della struttura (si può saltare e aggiungere dopo, ma per scegliere un piano serve un CIN valido). Non invia le schedine ad Alloggiati Web e non è pensato per raccogliere documenti d'identità.
