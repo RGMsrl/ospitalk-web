@@ -1,0 +1,2004 @@
+{
+ "it": {
+  "case-vacanza/": {
+   "guest": [
+    [
+     "g",
+     "Siamo quasi arrivati: qual è il codice della cassetta delle chiavi?"
+    ],
+    [
+     "o",
+     "I codici di accesso arrivano dopo che l'host ti ha accolto, di persona o in videochiamata: l'ho avvisato. Quando ha confermato, chiedimeli di nuovo."
+    ],
+    [
+     "o",
+     "Il tuo accesso a Casa al mare è pronto: rispondi CODICE per ricevere i codici."
+    ],
+    [
+     "g",
+     "CODICE"
+    ],
+    [
+     "o",
+     "Ecco i tuoi codici di accesso:\nCassetta delle chiavi: ••••"
+    ]
+   ],
+   "host": [
+    [
+     "o",
+     "⏰ Ritardo · Casa al mare · Rossi: ora previsto alle 23:30 del 12/06/2027 · ospiti: 2 (prima: 19:00)."
+    ],
+    [
+     "h",
+     "RICONOSCIUTO #1 2"
+    ],
+    [
+     "o",
+     "Registrato: hai riconosciuto 2 persone per Rossi (di persona). Gli ho scritto che può chiedermi i codici.\nÈ la tua dichiarazione: l'identificazione degli ospiti resta a tuo carico come previsto dalla legge."
+    ]
+   ]
+  },
+  "bnb/": {
+   "guest": [
+    [
+     "o",
+     "🥐 Colazione del 13/06/2027: hai preferenze o intolleranze? Rispondi con i numeri:\n1. senza glutine\n2. senza lattosio\n3. vegetariano\n4. vegano\n5. senza frutta a guscio\n6. nessuna\n7. altro (scrivi 7 e cosa, es. 7 allergia alle fragole)\nIl dato serve solo per la colazione, lo inoltro alla struttura solo dopo il tuo SI e viene cancellato dopo il soggiorno."
+    ],
+    [
+     "g",
+     "1"
+    ],
+    [
+     "o",
+     "Ho annotato per la colazione del 13/06/2027: senza glutine. Rispondi SI per inoltrarlo alla struttura, NO per cancellarlo.\nSono dati sulla salute: li uso solo per questo servizio, li inoltro alla struttura solo dopo il tuo SI e li cancello il giorno dopo la partenza. Con NO li cancello subito, anche più tardi."
+    ],
+    [
+     "g",
+     "SI"
+    ],
+    [
+     "o",
+     "Grazie, ho inoltrato le tue preferenze per la colazione del 13/06/2027 alla struttura."
+    ]
+   ],
+   "host": [
+    [
+     "o",
+     "🥐 Colazione del 13/06/2027 · B&B del borgo\n• Camera 2: senza glutine\nPreferenze date dagli ospiti con il loro consenso: usale solo per la colazione."
+    ],
+    [
+     "o",
+     "Nuova richiesta #12 · B&B del borgo · Camera 2\nLate check-out · 13/06/2027 · 12:00\nOspite: Rossi\nRispondi SI 12, NO 12 oppure ALTERNATIVA 12 <proposta> (o rispondi citando questo messaggio)."
+    ],
+    [
+     "h",
+     "SI 12"
+    ],
+    [
+     "o",
+     "Fatto: richiesta #12 confermata. Lo comunico all'ospite."
+    ]
+   ]
+  },
+  "affittacamere/": {
+   "guest": [
+    [
+     "g",
+     "Siamo in ritardo, arriviamo verso le 23:30."
+    ],
+    [
+     "o",
+     "Grazie, ho comunicato alla struttura l'arrivo verso le 23:30 del 12/06/2027."
+    ],
+    [
+     "g",
+     "Mi dai il codice della camera?"
+    ],
+    [
+     "o",
+     "I codici di accesso arrivano dopo che l'host ti ha accolto, di persona o in videochiamata: l'ho avvisato. Quando ha confermato, chiedimeli di nuovo."
+    ]
+   ],
+   "host": [
+    [
+     "c",
+     "Nuova richiesta #7 · Le stanze del porto · Camera 2\nLate check-out · 13/06/2027 · 12:00\nOspite: Rossi\nRispondi SI 7, NO 7 oppure ALTERNATIVA 7 <proposta> (o rispondi citando questo messaggio)."
+    ],
+    [
+     "k",
+     "SI 7"
+    ],
+    [
+     "c",
+     "Fatto: richiesta #7 confermata. Lo comunico all'ospite."
+    ],
+    [
+     "h",
+     "SI 7"
+    ],
+    [
+     "o",
+     "La richiesta #7 è già stata gestita da Anna (confermata)."
+    ]
+   ]
+  },
+  "agriturismi/": {
+   "guest": [
+    [
+     "g",
+     "Vorremmo cenare da voi stasera alle 20:00, siamo in 4."
+    ],
+    [
+     "o",
+     "Riepilogo della richiesta #8:\nCena · 12/06/2027 · 20:00 · 4 persone\nRispondi SI per inviarla alla struttura o NO per annullarla. Non è ancora confermata."
+    ],
+    [
+     "g",
+     "SI"
+    ],
+    [
+     "o",
+     "Richiesta #8 inviata alla struttura. Ti scrivo appena risponde: fino ad allora non è confermata."
+    ],
+    [
+     "o",
+     "Buone notizie: la richiesta #8 è confermata dalla struttura.\nCena · 12/06/2027 · 20:00 · 4 persone"
+    ],
+    [
+     "g",
+     "Nelle tagliatelle c'è il glutine?"
+    ],
+    [
+     "o",
+     "Su allergie e intolleranze non posso darti una risposta certa: solo la cucina può confermare ingredienti e possibili contaminazioni.\nSecondo quanto indicato dalla struttura: «Le tagliatelle contengono glutine e uova»\nL'informazione scritta sugli allergeni è comunque disponibile in struttura: chiedila al personale (Reg. UE 1169/2011)."
+    ]
+   ],
+   "host": [
+    [
+     "h",
+     "MENU OGGI\nTagliatelle al ragù, arrosto con patate, crostata"
+    ],
+    [
+     "o",
+     "Confermi il menu di oggi?\n\nTagliatelle al ragù, arrosto con patate, crostata\n\nRispondi SI per pubblicarlo, scrivi il testo corretto per sostituirlo, oppure NO per annullare."
+    ],
+    [
+     "h",
+     "SI"
+    ],
+    [
+     "o",
+     "Menu di oggi pubblicato alle 11:40: gli ospiti lo vedranno fino a mezzanotte.\nPer gli allergeni del menu scrivi ALLERGENI seguito dal testo da citare, oppure NO."
+    ],
+    [
+     "h",
+     "RISTORANTE PIENO"
+    ],
+    [
+     "o",
+     "Fatto: fino a mezzanotte dirò agli ospiti che stasera non si accettano prenotazioni per la cena. Le richieste già aperte restano. Per riaprire scrivi CUCINA APERTA."
+    ]
+   ]
+  }
+ },
+ "en": {
+  "case-vacanza/": {
+   "guest": [
+    [
+     "g",
+     "We're almost there: what's the key box code?"
+    ],
+    [
+     "o",
+     "The access codes come after your host has welcomed you, in person or on a video call: I've let them know. Once they confirm, just ask me again."
+    ],
+    [
+     "o",
+     "Your access to Casa al mare is ready: reply CODE to receive the codes."
+    ],
+    [
+     "g",
+     "CODE"
+    ],
+    [
+     "o",
+     "Here are your access codes:\nKey box: ••••"
+    ]
+   ],
+   "host": [
+    [
+     "o",
+     "⏰ Delay · Casa al mare · Rossi: now expected at 23:30 on 12/06/2027 · guests: 2 (before: 19:00)."
+    ],
+    [
+     "h",
+     "RICONOSCIUTO #1 2"
+    ],
+    [
+     "o",
+     "Recorded: you recognised 2 people for Rossi (in person). I told them they can ask me for the codes.\nThis is your statement: identifying the guests remains your responsibility as required by law."
+    ]
+   ]
+  },
+  "bnb/": {
+   "guest": [
+    [
+     "o",
+     "🥐 Breakfast on 13/06/2027: do you have any preferences or intolerances? Reply with the numbers:\n1. gluten-free\n2. lactose-free\n3. vegetarian\n4. vegan\n5. nut-free\n6. none\n7. other (write 7 and what, e.g. 7 strawberry allergy)\nThis is used only for breakfast, passed to the property only after your YES and deleted after your stay."
+    ],
+    [
+     "g",
+     "1"
+    ],
+    [
+     "o",
+     "I have noted for breakfast on 13/06/2027: gluten-free. Reply YES to pass it to the property, NO to delete it.\nThis is health data: I use it only for this service, forward it to the property only after your YES and delete it the day after check-out. NO deletes it at once, even later."
+    ],
+    [
+     "g",
+     "YES"
+    ],
+    [
+     "o",
+     "Thank you, I have passed your breakfast preferences for 13/06/2027 to the property."
+    ]
+   ],
+   "host": [
+    [
+     "o",
+     "🥐 Breakfast on 13/06/2027 · B&B del borgo\n• Room 2: gluten-free\nPreferences given by guests with their consent: use them for breakfast only."
+    ],
+    [
+     "o",
+     "New request #12 · B&B del borgo · Room 2\nLate check-out · 13/06/2027 · 12:00\nGuest: Rossi\nReply SI 12, NO 12 or ALTERNATIVA 12 <proposal> (or reply quoting this message)."
+    ],
+    [
+     "h",
+     "SI 12"
+    ],
+    [
+     "o",
+     "Done: request #12 confirmed. I'll tell the guest."
+    ]
+   ]
+  },
+  "affittacamere/": {
+   "guest": [
+    [
+     "g",
+     "We're running late, we'll arrive around 23:30."
+    ],
+    [
+     "o",
+     "Thank you, I have told the property you will arrive around 23:30 on 12/06/2027."
+    ],
+    [
+     "g",
+     "Can you give me the room code?"
+    ],
+    [
+     "o",
+     "The access codes come after your host has welcomed you, in person or on a video call: I've let them know. Once they confirm, just ask me again."
+    ]
+   ],
+   "host": [
+    [
+     "c",
+     "New request #7 · Le stanze del porto · Room 2\nLate check-out · 13/06/2027 · 12:00\nGuest: Rossi\nReply SI 7, NO 7 or ALTERNATIVA 7 <proposal> (or reply quoting this message)."
+    ],
+    [
+     "k",
+     "SI 7"
+    ],
+    [
+     "c",
+     "Done: request #7 confirmed. I'll tell the guest."
+    ],
+    [
+     "h",
+     "SI 7"
+    ],
+    [
+     "o",
+     "Request #7 was already handled by Anna (confirmed)."
+    ]
+   ]
+  },
+  "agriturismi/": {
+   "guest": [
+    [
+     "g",
+     "We'd like to have dinner tonight at 20:00, there are 4 of us."
+    ],
+    [
+     "o",
+     "Summary of request #8:\nDinner · 12/06/2027 · 20:00 · 4 people\nReply YES to send it to the property or NO to cancel it. It isn't confirmed yet."
+    ],
+    [
+     "g",
+     "YES"
+    ],
+    [
+     "o",
+     "Request #8 sent to the property. I'll write as soon as they answer: until then it isn't confirmed."
+    ],
+    [
+     "o",
+     "Good news: request #8 is confirmed by the property.\nDinner · 12/06/2027 · 20:00 · 4 people"
+    ],
+    [
+     "g",
+     "Is there gluten in the tagliatelle?"
+    ],
+    [
+     "o",
+     "I cannot give you a definite answer about allergies and intolerances: only the kitchen can confirm ingredients and possible cross-contamination.\nAccording to the property: «The tagliatelle contain gluten and eggs»\nWritten allergen information is in any case available at the property: please ask the staff (EU Regulation 1169/2011)."
+    ]
+   ],
+   "host": [
+    [
+     "h",
+     "MENU TODAY\nTagliatelle with ragù, roast with potatoes, jam tart"
+    ],
+    [
+     "o",
+     "Do you confirm today's menu?\n\nTagliatelle with ragù, roast with potatoes, jam tart\n\nReply YES to publish it, type the correct text to replace it, or NO to cancel."
+    ],
+    [
+     "h",
+     "YES"
+    ],
+    [
+     "o",
+     "Today's menu published at 11:40: guests will see it until midnight.\nFor the menu's allergens write ALLERGENS followed by the text to quote, or NO."
+    ],
+    [
+     "h",
+     "RESTAURANT FULL"
+    ],
+    [
+     "o",
+     "Done: until midnight I'll tell guests that no dinner bookings are taken tonight. Requests already open stay as they are. To reopen write KITCHEN OPEN."
+    ]
+   ]
+  }
+ },
+ "de": {
+  "case-vacanza/": {
+   "guest": [
+    [
+     "g",
+     "Wir sind fast da: Wie lautet der Code vom Schlüsselkasten?"
+    ],
+    [
+     "o",
+     "Die Zugangscodes gibt es, nachdem Ihr Gastgeber Sie persönlich oder per Videoanruf empfangen hat: Ich habe ihn informiert. Sobald er es bestätigt, fragen Sie mich einfach noch einmal."
+    ],
+    [
+     "o",
+     "Ihr Zugang zu Casa al mare ist bereit: Antworten Sie CODE, um die Codes zu erhalten."
+    ],
+    [
+     "g",
+     "CODE"
+    ],
+    [
+     "o",
+     "Hier sind Ihre Zugangscodes:\nSchlüsselkasten: ••••"
+    ]
+   ],
+   "host": [
+    [
+     "o",
+     "⏰ Verspätung · Casa al mare · Rossi: jetzt erwartet um 23:30 Uhr am 12.06.2027 · Gäste: 2 (vorher: 19:00)."
+    ],
+    [
+     "h",
+     "RICONOSCIUTO #1 2"
+    ],
+    [
+     "o",
+     "Gespeichert: Sie haben 2 Personen für Rossi erkannt (persönlich). Ich habe ihm geschrieben, dass er mich nach den Codes fragen kann.\nDas ist Ihre Erklärung: Die Identifizierung der Gäste bleibt gesetzlich Ihre Verantwortung."
+    ]
+   ]
+  },
+  "bnb/": {
+   "guest": [
+    [
+     "o",
+     "🥐 Frühstück am 13.06.2027: Haben Sie Vorlieben oder Unverträglichkeiten? Antworten Sie mit den Nummern:\n1. glutenfrei\n2. laktosefrei\n3. vegetarisch\n4. vegan (rein pflanzlich)\n5. ohne Nüsse\n6. keine\n7. anderes (schreiben Sie 7 und was, z. B. 7 Erdbeerallergie)\nDie Angabe dient nur dem Frühstück, geht erst nach Ihrem JA an die Unterkunft und wird nach dem Aufenthalt gelöscht."
+    ],
+    [
+     "g",
+     "1"
+    ],
+    [
+     "o",
+     "Für das Frühstück am 13.06.2027 habe ich notiert: glutenfrei. Antworten Sie JA, um es an die Unterkunft weiterzugeben, NEIN, um es zu löschen.\nDas sind Gesundheitsdaten: Ich nutze sie nur für diesen Service, leite sie erst nach Ihrem JA an die Unterkunft weiter und lösche sie am Tag nach der Abreise. Mit NEIN lösche ich sie sofort, auch später."
+    ],
+    [
+     "g",
+     "JA"
+    ],
+    [
+     "o",
+     "Danke, ich habe Ihre Frühstückswünsche für den 13.06.2027 an die Unterkunft weitergegeben."
+    ]
+   ],
+   "host": [
+    [
+     "o",
+     "🥐 Frühstück am 13.06.2027 · B&B del borgo\n• Zimmer 2 – glutenfrei\nAngaben der Gäste mit ihrer Einwilligung: nur für das Frühstück verwenden."
+    ],
+    [
+     "o",
+     "Neue Anfrage #12 · B&B del borgo · Zimmer 2\nSpäter Check-out · 13.06.2027 · 12:00\nGast: Rossi\nAntworten Sie SI 12, NO 12 oder ALTERNATIVA 12 <Vorschlag> (oder antworten Sie mit Zitat dieser Nachricht)."
+    ],
+    [
+     "h",
+     "SI 12"
+    ],
+    [
+     "o",
+     "Erledigt: Anfrage #12 bestätigt. Ich sage es dem Gast."
+    ]
+   ]
+  },
+  "affittacamere/": {
+   "guest": [
+    [
+     "g",
+     "Wir verspäten uns und kommen gegen 23:30 Uhr an."
+    ],
+    [
+     "o",
+     "Vielen Dank, ich habe der Unterkunft Ihre Ankunft gegen 23:30 Uhr am 12.06.2027 mitgeteilt."
+    ],
+    [
+     "g",
+     "Können Sie mir den Zimmercode geben?"
+    ],
+    [
+     "o",
+     "Die Zugangscodes gibt es, nachdem Ihr Gastgeber Sie persönlich oder per Videoanruf empfangen hat: Ich habe ihn informiert. Sobald er es bestätigt, fragen Sie mich einfach noch einmal."
+    ]
+   ],
+   "host": [
+    [
+     "c",
+     "Neue Anfrage #7 · Le stanze del porto · Zimmer 2\nSpäter Check-out · 13.06.2027 · 12:00\nGast: Rossi\nAntworten Sie SI 7, NO 7 oder ALTERNATIVA 7 <Vorschlag> (oder antworten Sie mit Zitat dieser Nachricht)."
+    ],
+    [
+     "k",
+     "SI 7"
+    ],
+    [
+     "c",
+     "Erledigt: Anfrage #7 bestätigt. Ich sage es dem Gast."
+    ],
+    [
+     "h",
+     "SI 7"
+    ],
+    [
+     "o",
+     "Die Anfrage #7 wurde bereits von Anna bearbeitet (bestätigt)."
+    ]
+   ]
+  },
+  "agriturismi/": {
+   "guest": [
+    [
+     "g",
+     "Wir möchten heute um 20:00 Uhr bei Ihnen zu Abend essen, wir sind zu viert."
+    ],
+    [
+     "o",
+     "Zusammenfassung der Anfrage #8:\nAbendessen · 12.06.2027 · 20:00 · 4 Personen\nAntworten Sie JA, um sie an die Unterkunft zu senden, oder NEIN, um sie zu verwerfen. Sie ist noch nicht bestätigt."
+    ],
+    [
+     "g",
+     "JA"
+    ],
+    [
+     "o",
+     "Anfrage #8 an die Unterkunft gesendet. Ich melde mich, sobald sie antwortet: bis dahin ist sie nicht bestätigt."
+    ],
+    [
+     "o",
+     "Gute Nachricht: Die Unterkunft hat die Anfrage #8 bestätigt.\nAbendessen · 12.06.2027 · 20:00 · 4 Personen"
+    ],
+    [
+     "g",
+     "Ist in den Tagliatelle Gluten?"
+    ],
+    [
+     "o",
+     "Zu Allergien und Unverträglichkeiten kann ich Ihnen keine sichere Antwort geben: nur die Küche kann Zutaten und mögliche Kontaminationen bestätigen.\nLaut Angaben der Unterkunft: «Die Tagliatelle enthalten Gluten und Eier»\nDie schriftliche Allergeninformation ist in jedem Fall in der Unterkunft erhältlich: fragen Sie das Personal (EU-Verordnung 1169/2011)."
+    ]
+   ],
+   "host": [
+    [
+     "h",
+     "MENÜ HEUTE\nTagliatelle mit Ragù, Braten mit Kartoffeln, Mürbeteigkuchen"
+    ],
+    [
+     "o",
+     "Bestätigen Sie das heutige Menü?\n\nTagliatelle mit Ragù, Braten mit Kartoffeln, Mürbeteigkuchen\n\nAntworten Sie JA zum Veröffentlichen, schreiben Sie den korrekten Text, um es zu ersetzen, oder NEIN zum Abbrechen."
+    ],
+    [
+     "h",
+     "JA"
+    ],
+    [
+     "o",
+     "Heutiges Menü um 11:40 veröffentlicht: die Gäste sehen es bis Mitternacht.\nFür die Allergene des Menüs schreiben Sie ALLERGENE und den zu zitierenden Text, oder NEIN."
+    ],
+    [
+     "h",
+     "KÜCHE GESCHLOSSEN"
+    ],
+    [
+     "o",
+     "Erledigt: bis Mitternacht sage ich den Gästen, dass heute Abend keine Reservierungen für das Abendessen angenommen werden. Offene Anfragen bleiben bestehen. Zum Öffnen schreiben Sie KUCHE OFFEN."
+    ]
+   ]
+  }
+ },
+ "fr": {
+  "case-vacanza/": {
+   "guest": [
+    [
+     "g",
+     "Nous arrivons bientôt : quel est le code de la boîte à clés ?"
+    ],
+    [
+     "o",
+     "Les codes d'accès arrivent après que votre hôte vous a accueilli, en personne ou en appel vidéo : je l'ai prévenu. Dès qu'il confirme, redemandez-les-moi."
+    ],
+    [
+     "o",
+     "Votre accès à Casa al mare est prêt : répondez CODE pour recevoir les codes."
+    ],
+    [
+     "g",
+     "CODE"
+    ],
+    [
+     "o",
+     "Voici vos codes d'accès :\nBoîte à clés: ••••"
+    ]
+   ],
+   "host": [
+    [
+     "o",
+     "⏰ Retard · Casa al mare · Rossi : désormais prévue à 23:30 le 12/06/2027 · personnes : 2 (avant : 19:00)."
+    ],
+    [
+     "h",
+     "RICONOSCIUTO #1 2"
+    ],
+    [
+     "o",
+     "Enregistré : vous avez reconnu 2 personnes pour Rossi (en personne). Je lui ai écrit qu'il peut me demander les codes.\nC'est votre déclaration : l'identification des voyageurs reste sous votre responsabilité selon la loi."
+    ]
+   ]
+  },
+  "bnb/": {
+   "guest": [
+    [
+     "o",
+     "🥐 Petit-déjeuner du 13/06/2027 : avez-vous des préférences ou des intolérances ? Répondez avec les numéros :\n1. sans gluten\n2. sans lactose\n3. végétarien\n4. végan\n5. sans fruits à coque\n6. aucune\n7. autre (écrivez 7 et quoi, ex. 7 allergie aux fraises)\nCette information sert uniquement au petit-déjeuner, n'est transmise au logement qu'après votre OUI et est effacée après le séjour."
+    ],
+    [
+     "g",
+     "1"
+    ],
+    [
+     "o",
+     "J'ai noté pour le petit-déjeuner du 13/06/2027 : sans gluten. Répondez OUI pour le transmettre au logement, NON pour l'effacer.\nCe sont des données de santé : je les utilise seulement pour ce service, je les transmets à l'établissement seulement après votre OUI et je les efface le lendemain du départ. NON les efface tout de suite, même plus tard."
+    ],
+    [
+     "g",
+     "OUI"
+    ],
+    [
+     "o",
+     "Merci, j'ai transmis vos préférences pour le petit-déjeuner du 13/06/2027 au logement."
+    ]
+   ],
+   "host": [
+    [
+     "o",
+     "🥐 Petit-déjeuner du 13/06/2027 · B&B del borgo\n• Chambre 2 : sans gluten\nPréférences données par les voyageurs avec leur consentement : pour le petit-déjeuner uniquement."
+    ],
+    [
+     "o",
+     "Nouvelle demande #12 · B&B del borgo · Chambre 2\nDépart tardif · 13/06/2027 · 12:00\nClient : Rossi\nRépondez SI 12, NO 12 ou ALTERNATIVA 12 <proposition> (ou répondez en citant ce message)."
+    ],
+    [
+     "h",
+     "SI 12"
+    ],
+    [
+     "o",
+     "C'est fait : demande #12 confirmée. Je préviens le client."
+    ]
+   ]
+  },
+  "affittacamere/": {
+   "guest": [
+    [
+     "g",
+     "Nous sommes en retard, nous arriverons vers 23h30."
+    ],
+    [
+     "o",
+     "Merci, j'ai indiqué à l'établissement votre arrivée vers 23:30 le 12/06/2027."
+    ],
+    [
+     "g",
+     "Pouvez-vous me donner le code de la chambre ?"
+    ],
+    [
+     "o",
+     "Les codes d'accès arrivent après que votre hôte vous a accueilli, en personne ou en appel vidéo : je l'ai prévenu. Dès qu'il confirme, redemandez-les-moi."
+    ]
+   ],
+   "host": [
+    [
+     "c",
+     "Nouvelle demande #7 · Le stanze del porto · Chambre 2\nDépart tardif · 13/06/2027 · 12:00\nClient : Rossi\nRépondez SI 7, NO 7 ou ALTERNATIVA 7 <proposition> (ou répondez en citant ce message)."
+    ],
+    [
+     "k",
+     "SI 7"
+    ],
+    [
+     "c",
+     "C'est fait : demande #7 confirmée. Je préviens le client."
+    ],
+    [
+     "h",
+     "SI 7"
+    ],
+    [
+     "o",
+     "La demande #7 a déjà été traitée par Anna (confirmée)."
+    ]
+   ]
+  },
+  "agriturismi/": {
+   "guest": [
+    [
+     "g",
+     "Nous aimerions dîner chez vous ce soir à 20h00, nous sommes 4."
+    ],
+    [
+     "o",
+     "Récapitulatif de la demande #8 :\nDîner · 12/06/2027 · 20:00 · 4 personnes\nRépondez OUI pour l'envoyer à l'établissement ou NON pour l'annuler. Elle n'est pas encore confirmée."
+    ],
+    [
+     "g",
+     "OUI"
+    ],
+    [
+     "o",
+     "Demande #8 envoyée à l'établissement. Je vous écris dès qu'il répond : d'ici là, elle n'est pas confirmée."
+    ],
+    [
+     "o",
+     "Bonne nouvelle : l'établissement a confirmé la demande #8.\nDîner · 12/06/2027 · 20:00 · 4 personnes"
+    ],
+    [
+     "g",
+     "Y a-t-il du gluten dans les tagliatelles ?"
+    ],
+    [
+     "o",
+     "Je ne peux pas vous donner de réponse certaine sur les allergies et intolérances : seule la cuisine peut confirmer les ingrédients et les contaminations possibles.\nD'après les indications de l'établissement : «Les tagliatelles contiennent du gluten et des œufs»\nL'information écrite sur les allergènes est de toute façon disponible sur place : demandez-la au personnel (Règlement UE 1169/2011)."
+    ]
+   ],
+   "host": [
+    [
+     "h",
+     "MENU DU JOUR\nTagliatelles au ragoût, rôti aux pommes de terre, tarte à la confiture"
+    ],
+    [
+     "o",
+     "Confirmez-vous le menu du jour ?\n\nTagliatelles au ragoût, rôti aux pommes de terre, tarte à la confiture\n\nRépondez OUI pour le publier, écrivez le texte correct pour le remplacer, ou NON pour annuler."
+    ],
+    [
+     "h",
+     "OUI"
+    ],
+    [
+     "o",
+     "Menu du jour publié à 11:40 : les clients le verront jusqu'à minuit.\nPour les allergènes du menu écrivez ALLERGENES suivi du texte à citer, ou NON."
+    ],
+    [
+     "h",
+     "CUISINE FERMÉE"
+    ],
+    [
+     "o",
+     "C'est fait : jusqu'à minuit je dirai aux clients que ce soir aucune réservation n'est acceptée pour le dîner. Les demandes déjà ouvertes restent. Pour rouvrir écrivez CUISINE OUVERTE."
+    ]
+   ]
+  }
+ },
+ "es": {
+  "case-vacanza/": {
+   "guest": [
+    [
+     "g",
+     "Estamos llegando: ¿cuál es el código de la caja de llaves?"
+    ],
+    [
+     "o",
+     "Los códigos de acceso llegan después de que tu anfitrión te haya recibido, en persona o por videollamada: ya le he avisado. Cuando lo confirme, pídemelos de nuevo."
+    ],
+    [
+     "o",
+     "Tu acceso a Casa al mare está listo: responde CÓDIGO para recibir los códigos."
+    ],
+    [
+     "g",
+     "CÓDIGO"
+    ],
+    [
+     "o",
+     "Aquí tienes tus códigos de acceso:\nCaja de llaves: ••••"
+    ]
+   ],
+   "host": [
+    [
+     "o",
+     "⏰ Retraso · Casa al mare · Rossi: ahora prevista a las 23:30 del 12/06/2027 · huéspedes: 2 (antes: 19:00)."
+    ],
+    [
+     "h",
+     "RICONOSCIUTO #1 2"
+    ],
+    [
+     "o",
+     "Registrado: has reconocido a 2 personas para Rossi (en persona). Le he escrito que puede pedirme los códigos.\nEs tu declaración: la identificación de los huéspedes sigue siendo responsabilidad tuya según la ley."
+    ]
+   ]
+  },
+  "bnb/": {
+   "guest": [
+    [
+     "o",
+     "🥐 Desayuno del 13/06/2027: ¿tienes preferencias o intolerancias? Responde con los números:\n1. sin gluten\n2. sin lactosa\n3. vegetariano\n4. vegano\n5. sin frutos secos\n6. ninguna\n7. otra (escribe 7 y cuál, p. ej. 7 alergia a las fresas)\nEl dato sirve solo para el desayuno, lo paso al alojamiento solo después de tu SÍ y se borra después de la estancia."
+    ],
+    [
+     "g",
+     "1"
+    ],
+    [
+     "o",
+     "He anotado para el desayuno del 13/06/2027: sin gluten. Responde SÍ para pasarlo al alojamiento, NO para borrarlo.\nSon datos de salud: los uso solo para este servicio, los envío al alojamiento solo después de tu SÍ y los borro el día después de la salida. Con NO los borro enseguida, también más tarde."
+    ],
+    [
+     "g",
+     "SÍ"
+    ],
+    [
+     "o",
+     "Gracias, he pasado tus preferencias para el desayuno del 13/06/2027 al alojamiento."
+    ]
+   ],
+   "host": [
+    [
+     "o",
+     "🥐 Desayuno del 13/06/2027 · B&B del borgo\n• Habitación 2: sin gluten\nPreferencias dadas por los huéspedes con su consentimiento: úsalas solo para el desayuno."
+    ],
+    [
+     "o",
+     "Nueva petición #12 · B&B del borgo · Habitación 2\nLate check-out · 13/06/2027 · 12:00\nHuésped: Rossi\nResponde SI 12, NO 12 o ALTERNATIVA 12 <propuesta> (o responde citando este mensaje)."
+    ],
+    [
+     "h",
+     "SI 12"
+    ],
+    [
+     "o",
+     "Hecho: petición #12 confirmada. Se lo comunico al huésped."
+    ]
+   ]
+  },
+  "affittacamere/": {
+   "guest": [
+    [
+     "g",
+     "Vamos con retraso, llegaremos sobre las 23:30."
+    ],
+    [
+     "o",
+     "Gracias, he comunicado al alojamiento que llegarás hacia las 23:30 del 12/06/2027."
+    ],
+    [
+     "g",
+     "¿Me das el código de la habitación?"
+    ],
+    [
+     "o",
+     "Los códigos de acceso llegan después de que tu anfitrión te haya recibido, en persona o por videollamada: ya le he avisado. Cuando lo confirme, pídemelos de nuevo."
+    ]
+   ],
+   "host": [
+    [
+     "c",
+     "Nueva petición #7 · Le stanze del porto · Habitación 2\nLate check-out · 13/06/2027 · 12:00\nHuésped: Rossi\nResponde SI 7, NO 7 o ALTERNATIVA 7 <propuesta> (o responde citando este mensaje)."
+    ],
+    [
+     "k",
+     "SI 7"
+    ],
+    [
+     "c",
+     "Hecho: petición #7 confirmada. Se lo comunico al huésped."
+    ],
+    [
+     "h",
+     "SI 7"
+    ],
+    [
+     "o",
+     "La petición #7 ya la ha gestionado Anna (confirmada)."
+    ]
+   ]
+  },
+  "agriturismi/": {
+   "guest": [
+    [
+     "g",
+     "Nos gustaría cenar ahí esta noche a las 20:00, somos 4."
+    ],
+    [
+     "o",
+     "Resumen de la petición #8:\nCena · 12/06/2027 · 20:00 · 4 personas\nResponde SÍ para enviarla al alojamiento o NO para anularla. Aún no está confirmada."
+    ],
+    [
+     "g",
+     "SÍ"
+    ],
+    [
+     "o",
+     "Petición #8 enviada al alojamiento. Te escribo en cuanto respondan: hasta entonces no está confirmada."
+    ],
+    [
+     "o",
+     "Buenas noticias: el alojamiento ha confirmado la petición #8.\nCena · 12/06/2027 · 20:00 · 4 personas"
+    ],
+    [
+     "g",
+     "¿Los tagliatelle llevan gluten?"
+    ],
+    [
+     "o",
+     "Sobre alergias e intolerancias no puedo darte una respuesta segura: solo la cocina puede confirmar ingredientes y posibles contaminaciones.\nSegún lo indicado por el alojamiento: «Los tagliatelle contienen gluten y huevo»\nLa información escrita sobre alérgenos está disponible en el alojamiento: pídesela al personal (Reglamento UE 1169/2011)."
+    ]
+   ],
+   "host": [
+    [
+     "h",
+     "MENÚ DEL DÍA\nTagliatelle al ragú, asado con patatas, tarta de mermelada"
+    ],
+    [
+     "o",
+     "¿Confirmas el menú de hoy?\n\nTagliatelle al ragú, asado con patatas, tarta de mermelada\n\nResponde SI para publicarlo, escribe el texto correcto para sustituirlo, o NO para anular."
+    ],
+    [
+     "h",
+     "SÍ"
+    ],
+    [
+     "o",
+     "Menú de hoy publicado a las 11:40: los huéspedes lo verán hasta medianoche.\nPara los alérgenos del menú escribe ALERGENOS seguido del texto a citar, o NO."
+    ],
+    [
+     "h",
+     "COCINA CERRADA"
+    ],
+    [
+     "o",
+     "Hecho: hasta medianoche diré a los huéspedes que esta noche no se aceptan reservas para la cena. Las solicitudes ya abiertas se mantienen. Para reabrir escribe COCINA ABIERTA."
+    ]
+   ]
+  }
+ },
+ "pt": {
+  "case-vacanza/": {
+   "guest": [
+    [
+     "g",
+     "Estamos quase a chegar: qual é o código da caixa de chaves?"
+    ],
+    [
+     "o",
+     "Os códigos de acesso chegam depois de o anfitrião o receber, pessoalmente ou por videochamada: já o avisei. Quando ele confirmar, peça-mos de novo."
+    ],
+    [
+     "o",
+     "O seu acesso a Casa al mare está pronto: responda CÓDIGO para receber os códigos."
+    ],
+    [
+     "g",
+     "CÓDIGO"
+    ],
+    [
+     "o",
+     "Aqui estão os seus códigos de acesso:\nCaixa de chaves: ••••"
+    ]
+   ],
+   "host": [
+    [
+     "o",
+     "⏰ Atraso · Casa al mare · Rossi: agora prevista às 23:30 de 12/06/2027 · hóspedes: 2 (antes: 19:00)."
+    ],
+    [
+     "h",
+     "RICONOSCIUTO #1 2"
+    ],
+    [
+     "o",
+     "Registado: reconheceste 2 pessoas para Rossi (pessoalmente). Escrevi-lhe que me pode pedir os códigos.\nÉ a tua declaração: a identificação dos hóspedes continua a ser da tua responsabilidade nos termos da lei."
+    ]
+   ]
+  },
+  "bnb/": {
+   "guest": [
+    [
+     "o",
+     "🥐 Café da manhã de 13/06/2027: tem preferências ou intolerâncias? Responda com os números:\n1. sem glúten\n2. sem lactose\n3. vegetariano\n4. vegano\n5. sem oleaginosas\n6. nenhuma\n7. outra (escreva 7 e qual, ex.: 7 alergia a morangos)\nO dado serve só para o café da manhã, é enviado à propriedade só depois do seu SIM e é apagado depois da estadia."
+    ],
+    [
+     "g",
+     "1"
+    ],
+    [
+     "o",
+     "Anotei para o café da manhã de 13/06/2027: sem glúten. Responda SIM para enviar à propriedade, NÃO para apagar.\nSão dados de saúde: uso-os só para este serviço, envio-os ao alojamento só depois do seu SIM e apago-os no dia seguinte à partida. Com NÃO apago-os logo, mesmo mais tarde."
+    ],
+    [
+     "g",
+     "SIM"
+    ],
+    [
+     "o",
+     "Obrigado, enviei as suas preferências para o café da manhã de 13/06/2027 à propriedade."
+    ]
+   ],
+   "host": [
+    [
+     "o",
+     "🥐 Café da manhã de 13/06/2027 · B&B del borgo\n• Quarto 2: sem glúten\nPreferências dadas pelos hóspedes com o seu consentimento: use-as só para o café da manhã."
+    ],
+    [
+     "o",
+     "Novo pedido #12 · B&B del borgo · Quarto 2\nLate check-out · 13/06/2027 · 12:00\nHóspede: Rossi\nResponda SI 12, NO 12 ou ALTERNATIVA 12 <proposta> (ou responda citando esta mensagem)."
+    ],
+    [
+     "h",
+     "SI 12"
+    ],
+    [
+     "o",
+     "Feito: pedido #12 confirmado. Vou informar o hóspede."
+    ]
+   ]
+  },
+  "affittacamere/": {
+   "guest": [
+    [
+     "g",
+     "Estamos atrasados, chegamos por volta das 23:30."
+    ],
+    [
+     "o",
+     "Obrigado, comuniquei ao alojamento a chegada por volta das 23:30 de 12/06/2027."
+    ],
+    [
+     "g",
+     "Pode dar-me o código do quarto?"
+    ],
+    [
+     "o",
+     "Os códigos de acesso chegam depois de o anfitrião o receber, pessoalmente ou por videochamada: já o avisei. Quando ele confirmar, peça-mos de novo."
+    ]
+   ],
+   "host": [
+    [
+     "c",
+     "Novo pedido #7 · Le stanze del porto · Quarto 2\nLate check-out · 13/06/2027 · 12:00\nHóspede: Rossi\nResponda SI 7, NO 7 ou ALTERNATIVA 7 <proposta> (ou responda citando esta mensagem)."
+    ],
+    [
+     "k",
+     "SI 7"
+    ],
+    [
+     "c",
+     "Feito: pedido #7 confirmado. Vou informar o hóspede."
+    ],
+    [
+     "h",
+     "SI 7"
+    ],
+    [
+     "o",
+     "O pedido #7 já foi tratado por Anna (confirmado)."
+    ]
+   ]
+  },
+  "agriturismi/": {
+   "guest": [
+    [
+     "g",
+     "Gostaríamos de jantar aí hoje às 20:00, somos 4."
+    ],
+    [
+     "o",
+     "Resumo do pedido #8:\nJantar · 12/06/2027 · 20:00 · 4 pessoas\nResponda SIM para o enviar ao alojamento ou NÃO para o cancelar. Ainda não está confirmado."
+    ],
+    [
+     "g",
+     "SIM"
+    ],
+    [
+     "o",
+     "Pedido #8 enviado ao alojamento. Escrevo-lhe assim que responderem: até lá não está confirmado."
+    ],
+    [
+     "o",
+     "Boas notícias: o alojamento confirmou o pedido #8.\nJantar · 12/06/2027 · 20:00 · 4 pessoas"
+    ],
+    [
+     "g",
+     "As tagliatelle têm glúten?"
+    ],
+    [
+     "o",
+     "Sobre alergias e intolerâncias não lhe posso dar uma resposta certa: só a cozinha pode confirmar ingredientes e possíveis contaminações.\nSegundo o indicado pelo alojamento: «As tagliatelle contêm glúten e ovos»\nA informação escrita sobre alergénios está de qualquer forma disponível no alojamento: peça-a ao pessoal (Regulamento UE 1169/2011)."
+    ]
+   ],
+   "host": [
+    [
+     "h",
+     "MENU DO DIA\nTagliatelle com ragu, assado com batatas, tarte de compota"
+    ],
+    [
+     "o",
+     "Confirma o menu de hoje?\n\nTagliatelle com ragu, assado com batatas, tarte de compota\n\nResponda SIM para o publicar, escreva o texto correto para o substituir, ou NÃO para anular."
+    ],
+    [
+     "h",
+     "SIM"
+    ],
+    [
+     "o",
+     "Menu de hoje publicado às 11:40: os hóspedes vão vê-lo até à meia-noite.\nPara os alergénios do menu escreva ALERGENOS seguido do texto a citar, ou NÃO."
+    ],
+    [
+     "h",
+     "COZINHA FECHADA"
+    ],
+    [
+     "o",
+     "Feito: até à meia-noite direi aos hóspedes que esta noite não se aceitam reservas para o jantar. Os pedidos já abertos mantêm-se. Para reabrir escreva COZINHA ABERTA."
+    ]
+   ]
+  }
+ },
+ "nl": {
+  "case-vacanza/": {
+   "guest": [
+    [
+     "g",
+     "We zijn er bijna: wat is de code van het sleutelkastje?"
+    ],
+    [
+     "o",
+     "De toegangscodes komen nadat uw gastheer u heeft ontvangen, persoonlijk of via een videogesprek: ik heb het hem laten weten. Zodra hij het bevestigt, vraag ze mij gewoon opnieuw."
+    ],
+    [
+     "o",
+     "Uw toegang tot Casa al mare is klaar: antwoord CODE om de codes te ontvangen."
+    ],
+    [
+     "g",
+     "CODE"
+    ],
+    [
+     "o",
+     "Hier zijn uw toegangscodes:\nSleutelkastje: ••••"
+    ]
+   ],
+   "host": [
+    [
+     "o",
+     "⏰ Vertraging · Casa al mare · Rossi: nu verwacht om 23:30 op 12-06-2027 · gasten: 2 (eerder: 19:00)."
+    ],
+    [
+     "h",
+     "RICONOSCIUTO #1 2"
+    ],
+    [
+     "o",
+     "Vastgelegd: u hebt 2 personen herkend voor Rossi (persoonlijk). Ik heb hem geschreven dat hij mij om de codes kan vragen.\nDit is uw verklaring: de identificatie van de gasten blijft volgens de wet uw verantwoordelijkheid."
+    ]
+   ]
+  },
+  "bnb/": {
+   "guest": [
+    [
+     "o",
+     "🥐 Ontbijt op 13-06-2027: heeft u voorkeuren of intoleranties? Antwoord met de nummers:\n1. glutenvrij\n2. lactosevrij\n3. vegetarisch\n4. veganistisch\n5. zonder noten\n6. geen\n7. anders (schrijf 7 en wat, bijv. 7 aardbeienallergie)\nDit wordt alleen voor het ontbijt gebruikt, pas na uw JA aan de accommodatie doorgegeven en na het verblijf verwijderd."
+    ],
+    [
+     "g",
+     "1"
+    ],
+    [
+     "o",
+     "Voor het ontbijt op 13-06-2027 heb ik genoteerd: glutenvrij. Antwoord JA om het aan de accommodatie door te geven, NEE om het te verwijderen.\nDit zijn gezondheidsgegevens: ik gebruik ze alleen voor deze dienst, stuur ze pas na uw JA door naar de accommodatie en wis ze de dag na vertrek. Met NEE wis ik ze meteen, ook later."
+    ],
+    [
+     "g",
+     "JA"
+    ],
+    [
+     "o",
+     "Dank u, ik heb uw ontbijtvoorkeuren voor 13-06-2027 aan de accommodatie doorgegeven."
+    ]
+   ],
+   "host": [
+    [
+     "o",
+     "🥐 Ontbijt op 13-06-2027 · B&B del borgo\n• Kamer 2: glutenvrij\nVoorkeuren van gasten met hun toestemming: alleen voor het ontbijt gebruiken."
+    ],
+    [
+     "o",
+     "Nieuw verzoek #12 · B&B del borgo · Kamer 2\nLate check-out · 13-06-2027 · 12:00\nGast: Rossi\nAntwoord SI 12, NO 12 of ALTERNATIVA 12 <voorstel> (of antwoord met een citaat van dit bericht)."
+    ],
+    [
+     "h",
+     "SI 12"
+    ],
+    [
+     "o",
+     "Gedaan: verzoek #12 bevestigd. Ik laat het de gast weten."
+    ]
+   ]
+  },
+  "affittacamere/": {
+   "guest": [
+    [
+     "g",
+     "We zijn later, we komen rond 23:30 aan."
+    ],
+    [
+     "o",
+     "Dank u, ik heb de accommodatie laten weten dat u rond 23:30 op 12-06-2027 aankomt."
+    ],
+    [
+     "g",
+     "Kunt u me de kamercode geven?"
+    ],
+    [
+     "o",
+     "De toegangscodes komen nadat uw gastheer u heeft ontvangen, persoonlijk of via een videogesprek: ik heb het hem laten weten. Zodra hij het bevestigt, vraag ze mij gewoon opnieuw."
+    ]
+   ],
+   "host": [
+    [
+     "c",
+     "Nieuw verzoek #7 · Le stanze del porto · Kamer 2\nLate check-out · 13-06-2027 · 12:00\nGast: Rossi\nAntwoord SI 7, NO 7 of ALTERNATIVA 7 <voorstel> (of antwoord met een citaat van dit bericht)."
+    ],
+    [
+     "k",
+     "SI 7"
+    ],
+    [
+     "c",
+     "Gedaan: verzoek #7 bevestigd. Ik laat het de gast weten."
+    ],
+    [
+     "h",
+     "SI 7"
+    ],
+    [
+     "o",
+     "Verzoek #7 is al afgehandeld door Anna (bevestigd)."
+    ]
+   ]
+  },
+  "agriturismi/": {
+   "guest": [
+    [
+     "g",
+     "We willen vanavond om 20:00 graag bij jullie eten, we zijn met 4 personen."
+    ],
+    [
+     "o",
+     "Samenvatting van verzoek #8:\nDiner · 12-06-2027 · 20:00 · 4 personen\nAntwoord JA om het naar de accommodatie te sturen of NEE om het te annuleren. Het is nog niet bevestigd."
+    ],
+    [
+     "g",
+     "JA"
+    ],
+    [
+     "o",
+     "Verzoek #8 verstuurd naar de accommodatie. Ik laat het weten zodra ze antwoorden: tot dan is het niet bevestigd."
+    ],
+    [
+     "o",
+     "Goed nieuws: de accommodatie heeft verzoek #8 bevestigd.\nDiner · 12-06-2027 · 20:00 · 4 personen"
+    ],
+    [
+     "g",
+     "Zit er gluten in de tagliatelle?"
+    ],
+    [
+     "o",
+     "Over allergieën en intoleranties kan ik u geen zeker antwoord geven: alleen de keuken kan ingrediënten en mogelijke kruisbesmetting bevestigen.\nVolgens de accommodatie: «De tagliatelle bevat gluten en ei»\nDe schriftelijke allergeneninformatie is hoe dan ook beschikbaar in de accommodatie: vraag ernaar bij het personeel (EU-Verordening 1169/2011)."
+    ]
+   ],
+   "host": [
+    [
+     "h",
+     "DAGMENU\nTagliatelle met ragù, gebraad met aardappelen, jamtaart"
+    ],
+    [
+     "o",
+     "Bevestigt u het menu van vandaag?\n\nTagliatelle met ragù, gebraad met aardappelen, jamtaart\n\nAntwoord JA om het te publiceren, typ de juiste tekst om het te vervangen, of NEE om te annuleren."
+    ],
+    [
+     "h",
+     "JA"
+    ],
+    [
+     "o",
+     "Menu van vandaag gepubliceerd om 11:40: gasten zien het tot middernacht.\nVoor de allergenen van het menu schrijft u ALLERGENEN gevolgd door de te citeren tekst, of NEE."
+    ],
+    [
+     "h",
+     "KEUKEN GESLOTEN"
+    ],
+    [
+     "o",
+     "Klaar: tot middernacht vertel ik gasten dat er vanavond geen dinerreserveringen worden aangenomen. Reeds open verzoeken blijven staan. Om te heropenen schrijft u KEUKEN OPEN."
+    ]
+   ]
+  }
+ },
+ "pl": {
+  "case-vacanza/": {
+   "guest": [
+    [
+     "g",
+     "Zaraz będziemy: jaki jest kod do skrytki na klucze?"
+    ],
+    [
+     "o",
+     "Kody dostępu przyjdą, gdy gospodarz przywita Cię osobiście lub podczas rozmowy wideo: powiadomiłem go. Gdy to potwierdzi, zapytaj mnie ponownie."
+    ],
+    [
+     "o",
+     "Twój dostęp do Casa al mare jest gotowy: odpowiedz KOD, aby otrzymać kody."
+    ],
+    [
+     "g",
+     "KOD"
+    ],
+    [
+     "o",
+     "Oto Twoje kody dostępu:\nSkrytka na klucze: ••••"
+    ]
+   ],
+   "host": [
+    [
+     "o",
+     "⏰ Opóźnienie · Casa al mare · Rossi: teraz planowany o 23:30 dnia 12.06.2027 · goście: 2 (wcześniej: 19:00)."
+    ],
+    [
+     "h",
+     "RICONOSCIUTO #1 2"
+    ],
+    [
+     "o",
+     "Zapisano: rozpoznałeś 2 osoby dla Rossi (osobiście). Napisałem mu, że może poprosić mnie o kody.\nTo Twoje oświadczenie: identyfikacja gości pozostaje Twoim obowiązkiem zgodnie z prawem."
+    ]
+   ]
+  },
+  "bnb/": {
+   "guest": [
+    [
+     "o",
+     "🥐 Śniadanie 13.06.2027: czy ma Pan/Pani preferencje lub nietolerancje? Proszę odpowiedzieć numerami:\n1. bez glutenu\n2. bez laktozy\n3. wegetariańskie\n4. wegańskie\n5. bez orzechów\n6. brak\n7. inne (napisz 7 i co, np. 7 alergia na truskawki)\nInformacja służy tylko do śniadania, trafia do obiektu dopiero po Pana/Pani TAK i jest usuwana po pobycie."
+    ],
+    [
+     "g",
+     "1"
+    ],
+    [
+     "o",
+     "Zanotowałem na śniadanie 13.06.2027: bez glutenu. Proszę odpowiedzieć TAK, aby przekazać to obiektowi, NIE, aby usunąć.\nTo dane o zdrowiu: używam ich tylko do tej usługi, przekazuję obiektowi dopiero po Pana/Pani TAK i usuwam je dzień po wyjeździe. NIE usuwa je od razu, także później."
+    ],
+    [
+     "g",
+     "TAK"
+    ],
+    [
+     "o",
+     "Dziękuję, przekazałem obiektowi Pana/Pani preferencje na śniadanie 13.06.2027."
+    ]
+   ],
+   "host": [
+    [
+     "o",
+     "🥐 Śniadanie 13.06.2027 · B&B del borgo\n• Pokój 2: bez glutenu\nPreferencje podane przez gości za ich zgodą: używaj ich tylko do śniadania."
+    ],
+    [
+     "o",
+     "Nowa prośba #12 · B&B del borgo · Pokój 2\nPóźne wymeldowanie · 13.06.2027 · 12:00\nGość: Rossi\nOdpowiedz SI 12, NO 12 lub ALTERNATIVA 12 <propozycja> (albo odpowiedz, cytując tę wiadomość)."
+    ],
+    [
+     "h",
+     "SI 12"
+    ],
+    [
+     "o",
+     "Gotowe: prośba #12 potwierdzona. Przekażę to gościowi."
+    ]
+   ]
+  },
+  "affittacamere/": {
+   "guest": [
+    [
+     "g",
+     "Spóźnimy się, będziemy około 23:30."
+    ],
+    [
+     "o",
+     "Dziękujemy, przekazałem obiektowi, że przyjadą Państwo około 23:30 dnia 12.06.2027."
+    ],
+    [
+     "g",
+     "Czy mogę prosić o kod do pokoju?"
+    ],
+    [
+     "o",
+     "Kody dostępu przyjdą, gdy gospodarz przywita Cię osobiście lub podczas rozmowy wideo: powiadomiłem go. Gdy to potwierdzi, zapytaj mnie ponownie."
+    ]
+   ],
+   "host": [
+    [
+     "c",
+     "Nowa prośba #7 · Le stanze del porto · Pokój 2\nPóźne wymeldowanie · 13.06.2027 · 12:00\nGość: Rossi\nOdpowiedz SI 7, NO 7 lub ALTERNATIVA 7 <propozycja> (albo odpowiedz, cytując tę wiadomość)."
+    ],
+    [
+     "k",
+     "SI 7"
+    ],
+    [
+     "c",
+     "Gotowe: prośba #7 potwierdzona. Przekażę to gościowi."
+    ],
+    [
+     "h",
+     "SI 7"
+    ],
+    [
+     "o",
+     "Prośbą #7 zajął się już Anna (potwierdzona)."
+    ]
+   ]
+  },
+  "agriturismi/": {
+   "guest": [
+    [
+     "g",
+     "Chcielibyśmy zjeść u Państwa kolację dziś o 20:00, jest nas 4."
+    ],
+    [
+     "o",
+     "Podsumowanie prośby #8:\nKolacja · 12.06.2027 · 20:00 · osoby: 4\nOdpowiedz TAK, aby wysłać ją do obiektu, lub NIE, aby ją anulować. Nie jest jeszcze potwierdzona."
+    ],
+    [
+     "g",
+     "TAK"
+    ],
+    [
+     "o",
+     "Prośba #8 wysłana do obiektu. Napiszę, gdy tylko odpowiedzą: do tego czasu nie jest potwierdzona."
+    ],
+    [
+     "o",
+     "Dobra wiadomość: obiekt potwierdził prośbę #8.\nKolacja · 12.06.2027 · 20:00 · osoby: 4"
+    ],
+    [
+     "g",
+     "Czy tagliatelle zawierają gluten?"
+    ],
+    [
+     "o",
+     "W sprawie alergii i nietolerancji nie mogę udzielić pewnej odpowiedzi: tylko kuchnia może potwierdzić składniki i możliwe zanieczyszczenia.\nWedług informacji obiektu: «Tagliatelle zawierają gluten i jaja»\nPisemna informacja o alergenach jest w każdym razie dostępna w obiekcie: proszę zapytać personel (Rozporządzenie UE 1169/2011)."
+    ]
+   ],
+   "host": [
+    [
+     "h",
+     "MENU DNIA\nTagliatelle z ragù, pieczeń z ziemniakami, kruche ciasto z dżemem"
+    ],
+    [
+     "o",
+     "Czy potwierdzają Państwo dzisiejsze menu?\n\nTagliatelle z ragù, pieczeń z ziemniakami, kruche ciasto z dżemem\n\nProszę odpowiedzieć TAK, aby je opublikować, napisać poprawny tekst, aby je zastąpić, lub NIE, aby anulować."
+    ],
+    [
+     "h",
+     "TAK"
+    ],
+    [
+     "o",
+     "Dzisiejsze menu opublikowane o 11:40: goście będą je widzieć do północy.\nAlergeny menu: proszę napisać ALERGENY i tekst do zacytowania, lub NIE."
+    ],
+    [
+     "h",
+     "KUCHNIA ZAMKNIĘTA"
+    ],
+    [
+     "o",
+     "Gotowe: do północy będę mówić gościom, że dziś wieczorem nie przyjmujemy rezerwacji na kolację. Otwarte prośby pozostają. Aby otworzyć ponownie, proszę napisać KUCHNIA OTWARTA."
+    ]
+   ]
+  }
+ },
+ "zh": {
+  "case-vacanza/": {
+   "guest": [
+    [
+     "g",
+     "我们快到了：钥匙盒的密码是多少？"
+    ],
+    [
+     "o",
+     "门禁密码会在房东亲自或通过视频通话接待您之后发送：我已通知房东。房东确认后，请再问我一次。"
+    ],
+    [
+     "o",
+     "您在Casa al mare的入住通道已准备就绪：回复 CODE 即可获取密码。"
+    ],
+    [
+     "g",
+     "CODE"
+    ],
+    [
+     "o",
+     "以下是您的门禁密码：\n钥匙盒: ••••"
+    ]
+   ],
+   "host": [
+    [
+     "o",
+     "⏰ 延误 · Casa al mare · Rossi：现预计2027年6月12日 23:30 · 客人：2（之前：19:00）。"
+    ],
+    [
+     "h",
+     "RICONOSCIUTO #1 2"
+    ],
+    [
+     "o",
+     "已记录：您为 Rossi 确认了 2 人（当面）。我已告诉客人可以向我索取密码。\n这是您的声明：根据法律，客人的身份登记仍由您负责。"
+    ]
+   ]
+  },
+  "bnb/": {
+   "guest": [
+    [
+     "o",
+     "🥐 2027年6月13日 的早餐：您有饮食偏好或不耐受吗？请回复数字：\n1. 无麸质\n2. 无乳糖\n3. 素食\n4. 纯素\n5. 无坚果\n6. 没有\n7. 其他（写 7 和内容，例如：7 草莓过敏）\n此信息仅用于早餐，只有在您回复 YES 后才会转给住宿方，并在住宿结束后删除。"
+    ],
+    [
+     "g",
+     "1"
+    ],
+    [
+     "o",
+     "我已为 2027年6月13日 的早餐记下：无麸质。回复 YES 转给住宿方，回复 NO 删除。\n这些是健康数据：仅用于此项服务，只有在您回复“是”后才会转给住宿方，并在退房次日删除。回复“否”将立即删除，之后也可以。"
+    ],
+    [
+     "g",
+     "YES"
+    ],
+    [
+     "o",
+     "谢谢，我已将您 2027年6月13日 的早餐偏好转给住宿方。"
+    ]
+   ],
+   "host": [
+    [
+     "o",
+     "🥐 2027年6月13日 的早餐 · B&B del borgo\n• 2 号房：无麸质\n客人经同意提供的偏好：仅用于早餐。"
+    ],
+    [
+     "o",
+     "新请求 #12 · B&B del borgo · 2 号房\n延迟退房 · 2027年6月13日 · 12:00\n客人：Rossi\n回复 SI 12、NO 12 或 ALTERNATIVA 12 <建议>（或引用此消息回复）。"
+    ],
+    [
+     "h",
+     "SI 12"
+    ],
+    [
+     "o",
+     "已完成：请求 #12 已确认。我会告知客人。"
+    ]
+   ]
+  },
+  "affittacamere/": {
+   "guest": [
+    [
+     "g",
+     "我们会晚一点，大约 23:30 到。"
+    ],
+    [
+     "o",
+     "谢谢，我已告知住宿方您预计于2027年6月12日 23:30左右到达。"
+    ],
+    [
+     "g",
+     "可以告诉我房间密码吗？"
+    ],
+    [
+     "o",
+     "门禁密码会在房东亲自或通过视频通话接待您之后发送：我已通知房东。房东确认后，请再问我一次。"
+    ]
+   ],
+   "host": [
+    [
+     "c",
+     "新请求 #7 · Le stanze del porto · 2 号房\n延迟退房 · 2027年6月13日 · 12:00\n客人：Rossi\n回复 SI 7、NO 7 或 ALTERNATIVA 7 <建议>（或引用此消息回复）。"
+    ],
+    [
+     "k",
+     "SI 7"
+    ],
+    [
+     "c",
+     "已完成：请求 #7 已确认。我会告知客人。"
+    ],
+    [
+     "h",
+     "SI 7"
+    ],
+    [
+     "o",
+     "请求 #7 已由 Anna 处理（已确认）。"
+    ]
+   ]
+  },
+  "agriturismi/": {
+   "guest": [
+    [
+     "g",
+     "我们今晚 20:00 想在你们这里吃晚餐，一共 4 人。"
+    ],
+    [
+     "o",
+     "请求 #8 摘要：\n晚餐 · 2027年6月12日 · 20:00 · 4 人\n回复“是”发送给住宿方，回复“否”取消。目前尚未确认。"
+    ],
+    [
+     "g",
+     "是"
+    ],
+    [
+     "o",
+     "请求 #8 已发送给住宿方。对方一回复我就通知您：在此之前尚未确认。"
+    ],
+    [
+     "o",
+     "好消息：住宿方已确认请求 #8。\n晚餐 · 2027年6月12日 · 20:00 · 4 人"
+    ],
+    [
+     "g",
+     "意式宽面里有麸质吗？"
+    ],
+    [
+     "o",
+     "关于过敏和不耐受，我无法给您确定的答复：只有厨房能确认配料和可能的交叉污染。\n根据住宿方提供的信息：«宽面含有麸质和鸡蛋»\n住宿处备有书面过敏原信息：请向工作人员索取（欧盟第 1169/2011 号条例）。"
+    ]
+   ],
+   "host": [
+    [
+     "h",
+     "今日菜单\n肉酱宽面、烤肉配土豆、果酱挞"
+    ],
+    [
+     "o",
+     "确认今天的菜单吗？\n\n肉酱宽面、烤肉配土豆、果酱挞\n\n回复 是 发布，输入正确文字可替换，回复 否 取消。"
+    ],
+    [
+     "h",
+     "是"
+    ],
+    [
+     "o",
+     "今日菜单已于 11:40 发布：客人可看到至午夜。\n如需菜单过敏原，请写 过敏原 加上要引用的文字，或回复 否。"
+    ],
+    [
+     "h",
+     "厨房关闭"
+    ],
+    [
+     "o",
+     "已完成：午夜前我会告诉客人今晚不接受晚餐预订。已有的请求保持不变。重新开放请写 厨房开放。"
+    ]
+   ]
+  }
+ },
+ "ja": {
+  "case-vacanza/": {
+   "guest": [
+    [
+     "g",
+     "もうすぐ着きます。キーボックスの番号を教えてください。"
+    ],
+    [
+     "o",
+     "アクセスコードは、ホストが対面またはビデオ通話でお迎えした後にお送りします。ホストには連絡済みです。確認が済みましたら、もう一度お尋ねください。"
+    ],
+    [
+     "o",
+     "Casa al mareへのアクセスの準備ができました。コードを受け取るには CODE と返信してください。"
+    ],
+    [
+     "g",
+     "CODE"
+    ],
+    [
+     "o",
+     "アクセスコードは次のとおりです：\nキーボックス: ••••"
+    ]
+   ],
+   "host": [
+    [
+     "o",
+     "⏰ 遅れ · Casa al mare · Rossi：2027年6月12日 23:30到着予定に変更 · ゲスト：2名（変更前：19:00）。"
+    ],
+    [
+     "h",
+     "RICONOSCIUTO #1 2"
+    ],
+    [
+     "o",
+     "記録しました：Rossi について 2 名を確認しました（対面）。コードを私に尋ねられることをゲストに伝えました。\nこれはお客様ご自身の申告です。法令に基づくゲストの本人確認は引き続きお客様の責任です。"
+    ]
+   ]
+  },
+  "bnb/": {
+   "guest": [
+    [
+     "o",
+     "🥐 2027年6月13日 の朝食：食事の好みやアレルギー・不耐症はありますか？番号でお答えください：\n1. グルテンフリー\n2. 乳糖不使用\n3. ベジタリアン\n4. ヴィーガン\n5. ナッツ不使用\n6. なし\n7. その他（7 と内容を書いてください。例：7 イチゴアレルギー）\nこの情報は朝食のためだけに使われ、YES のお返事の後にのみ施設へ伝えられ、ご滞在後に削除されます。"
+    ],
+    [
+     "g",
+     "1"
+    ],
+    [
+     "o",
+     "2027年6月13日 の朝食について次のとおり記録しました：グルテンフリー。施設へ伝える場合は YES、削除する場合は NO とお答えください。\nこれは健康に関するデータです。このサービスのためだけに使い、「はい」のご返信後にのみ施設へ伝え、チェックアウトの翌日に削除します。「いいえ」でいつでもすぐに削除します。"
+    ],
+    [
+     "g",
+     "YES"
+    ],
+    [
+     "o",
+     "ありがとうございます。2027年6月13日 の朝食のご希望を施設へお伝えしました。"
+    ]
+   ],
+   "host": [
+    [
+     "o",
+     "🥐 2027年6月13日 の朝食 · B&B del borgo\n• 2号室：グルテンフリー\nゲストの同意を得た希望です。朝食のためだけにお使いください。"
+    ],
+    [
+     "o",
+     "新しいリクエスト #12 · B&B del borgo · 2号室\nレイトチェックアウト · 2027年6月13日 · 12:00\nゲスト：Rossi\nSI 12、NO 12 または ALTERNATIVA 12 <提案> と返信してください（このメッセージを引用して返信も可）。"
+    ],
+    [
+     "h",
+     "SI 12"
+    ],
+    [
+     "o",
+     "完了：リクエスト #12 確定。ゲストに伝えます。"
+    ]
+   ]
+  },
+  "affittacamere/": {
+   "guest": [
+    [
+     "g",
+     "遅れています。23:30ごろに着きます。"
+    ],
+    [
+     "o",
+     "ありがとうございます。2027年6月12日 23:30ごろのご到着を施設にお伝えしました。"
+    ],
+    [
+     "g",
+     "部屋のコードを教えてください。"
+    ],
+    [
+     "o",
+     "アクセスコードは、ホストが対面またはビデオ通話でお迎えした後にお送りします。ホストには連絡済みです。確認が済みましたら、もう一度お尋ねください。"
+    ]
+   ],
+   "host": [
+    [
+     "c",
+     "新しいリクエスト #7 · Le stanze del porto · 2号室\nレイトチェックアウト · 2027年6月13日 · 12:00\nゲスト：Rossi\nSI 7、NO 7 または ALTERNATIVA 7 <提案> と返信してください（このメッセージを引用して返信も可）。"
+    ],
+    [
+     "k",
+     "SI 7"
+    ],
+    [
+     "c",
+     "完了：リクエスト #7 確定。ゲストに伝えます。"
+    ],
+    [
+     "h",
+     "SI 7"
+    ],
+    [
+     "o",
+     "リクエスト #7 はすでに Anna が対応済みです（確定）。"
+    ]
+   ]
+  },
+  "agriturismi/": {
+   "guest": [
+    [
+     "g",
+     "今夜20:00に4人で夕食をお願いしたいのですが。"
+    ],
+    [
+     "o",
+     "リクエスト #8 の内容：\n夕食 · 2027年6月12日 · 20:00 · 4名\n施設に送信する場合は「はい」、取り消す場合は「いいえ」と返信してください。まだ確定していません。"
+    ],
+    [
+     "g",
+     "はい"
+    ],
+    [
+     "o",
+     "リクエスト #8 を施設に送信しました。返事があり次第お知らせします：それまでは確定ではありません。"
+    ],
+    [
+     "o",
+     "お知らせ：リクエスト #8 が施設により確定しました。\n夕食 · 2027年6月12日 · 20:00 · 4名"
+    ],
+    [
+     "g",
+     "タリアテッレにグルテンは入っていますか？"
+    ],
+    [
+     "o",
+     "アレルギーや不耐症について確かなお答えはできません。材料や混入の可能性を確認できるのはキッチンだけです。\n施設の表示によると：«タリアテッレにはグルテンと卵が含まれます»\nアレルゲンに関する書面の情報は施設でご覧いただけます。スタッフにお尋ねください（EU規則 1169/2011）。"
+    ]
+   ],
+   "host": [
+    [
+     "h",
+     "今日のメニュー\nタリアテッレのラグー、ローストとポテト、ジャムのタルト"
+    ],
+    [
+     "o",
+     "本日のメニューを確定しますか？\n\nタリアテッレのラグー、ローストとポテト、ジャムのタルト\n\n公開するには はい、差し替えるには正しい文章を入力、取り消すには いいえ。"
+    ],
+    [
+     "h",
+     "はい"
+    ],
+    [
+     "o",
+     "本日のメニューを 11:40 に公開しました：ゲストは深夜0時まで見られます。\nメニューのアレルゲンは アレルゲン の後に引用する文章を書いてください。不要なら いいえ。"
+    ],
+    [
+     "h",
+     "キッチン休業"
+    ],
+    [
+     "o",
+     "完了：深夜0時まで、今夜は夕食の予約を受け付けないとゲストに伝えます。受付済みのリクエストはそのままです。再開するには キッチン営業 と書いてください。"
+    ]
+   ]
+  }
+ },
+ "ru": {
+  "case-vacanza/": {
+   "guest": [
+    [
+     "g",
+     "Мы почти приехали: какой код от ключницы?"
+    ],
+    [
+     "o",
+     "Коды доступа придут после того, как хозяин встретит Вас лично или по видеосвязи: я его предупредил. Когда он подтвердит, спросите меня ещё раз."
+    ],
+    [
+     "o",
+     "Ваш доступ в Casa al mare готов: ответьте КОД, чтобы получить коды."
+    ],
+    [
+     "g",
+     "КОД"
+    ],
+    [
+     "o",
+     "Ваши коды доступа:\nСейф для ключей: ••••"
+    ]
+   ],
+   "host": [
+    [
+     "o",
+     "⏰ Задержка · Casa al mare · Rossi: теперь ожидается в 23:30 12.06.2027 · гостей: 2 (ранее: 19:00)."
+    ],
+    [
+     "h",
+     "RICONOSCIUTO #1 2"
+    ],
+    [
+     "o",
+     "Записано: Вы подтвердили 2 чел. для Rossi (лично). Я написал гостю, что он может запросить у меня коды.\nЭто Ваше заявление: идентификация гостей по закону остаётся Вашей обязанностью."
+    ]
+   ]
+  },
+  "bnb/": {
+   "guest": [
+    [
+     "o",
+     "🥐 Завтрак 13.06.2027: есть ли у вас предпочтения или непереносимость? Ответьте цифрами:\n1. без глютена\n2. без лактозы\n3. вегетарианский\n4. веганский\n5. без орехов\n6. нет\n7. другое (напишите 7 и что, например: 7 аллергия на клубнику)\nЭти данные нужны только для завтрака, передаются объекту только после вашего ДА и удаляются после проживания."
+    ],
+    [
+     "g",
+     "1"
+    ],
+    [
+     "o",
+     "Я записал на завтрак 13.06.2027: без глютена. Ответьте ДА, чтобы передать объекту, НЕТ, чтобы удалить. \nЭто данные о здоровье: я использую их только для этой услуги, передаю объекту только после вашего ДА и удаляю на следующий день после выезда. НЕТ удаляет их сразу, в том числе позже."
+    ],
+    [
+     "g",
+     "ДА"
+    ],
+    [
+     "o",
+     "Спасибо, я передал объекту ваши пожелания к завтраку 13.06.2027."
+    ]
+   ],
+   "host": [
+    [
+     "o",
+     "🥐 Завтрак 13.06.2027 · B&B del borgo\n• Номер 2: без глютена\nПожелания гостей, данные с их согласия: используйте только для завтрака."
+    ],
+    [
+     "o",
+     "Новый запрос #12 · B&B del borgo · Номер 2\nПоздний выезд · 13.06.2027 · 12:00\nГость: Rossi\nОтветьте SI 12, NO 12 или ALTERNATIVA 12 <предложение> (или ответьте с цитатой этого сообщения)."
+    ],
+    [
+     "h",
+     "SI 12"
+    ],
+    [
+     "o",
+     "Готово: запрос #12 подтверждён. Я сообщу гостю."
+    ]
+   ]
+  },
+  "affittacamere/": {
+   "guest": [
+    [
+     "g",
+     "Мы опаздываем, приедем около 23:30."
+    ],
+    [
+     "o",
+     "Спасибо, я сообщил объекту, что Вы прибудете около 23:30 12.06.2027."
+    ],
+    [
+     "g",
+     "Подскажите, пожалуйста, код от номера?"
+    ],
+    [
+     "o",
+     "Коды доступа придут после того, как хозяин встретит Вас лично или по видеосвязи: я его предупредил. Когда он подтвердит, спросите меня ещё раз."
+    ]
+   ],
+   "host": [
+    [
+     "c",
+     "Новый запрос #7 · Le stanze del porto · Номер 2\nПоздний выезд · 13.06.2027 · 12:00\nГость: Rossi\nОтветьте SI 7, NO 7 или ALTERNATIVA 7 <предложение> (или ответьте с цитатой этого сообщения)."
+    ],
+    [
+     "k",
+     "SI 7"
+    ],
+    [
+     "c",
+     "Готово: запрос #7 подтверждён. Я сообщу гостю."
+    ],
+    [
+     "h",
+     "SI 7"
+    ],
+    [
+     "o",
+     "Запрос #7 уже обработан: Anna (подтверждён)."
+    ]
+   ]
+  },
+  "agriturismi/": {
+   "guest": [
+    [
+     "g",
+     "Мы хотели бы поужинать у вас сегодня в 20:00, нас 4 человека."
+    ],
+    [
+     "o",
+     "Сводка запроса #8:\nУжин · 12.06.2027 · 20:00 · человек: 4\nОтветьте ДА, чтобы отправить его в объект, или НЕТ, чтобы отменить. Он ещё не подтверждён."
+    ],
+    [
+     "g",
+     "ДА"
+    ],
+    [
+     "o",
+     "Запрос #8 отправлен в объект. Напишу, как только ответят: до тех пор он не подтверждён."
+    ],
+    [
+     "o",
+     "Хорошая новость: объект подтвердил запрос #8.\nУжин · 12.06.2027 · 20:00 · человек: 4"
+    ],
+    [
+     "g",
+     "В тальятелле есть глютен?"
+    ],
+    [
+     "o",
+     "Насчёт аллергий и непереносимостей я не могу дать вам точный ответ: только кухня может подтвердить ингредиенты и возможное перекрёстное загрязнение.\nПо информации объекта: «Тальятелле содержат глютен и яйца»\nПисьменная информация об аллергенах в любом случае есть на объекте: спросите у персонала (Регламент ЕС 1169/2011)."
+    ]
+   ],
+   "host": [
+    [
+     "h",
+     "МЕНЮ ДНЯ\nТальятелле с рагу, жаркое с картофелем, пирог с вареньем"
+    ],
+    [
+     "o",
+     "Подтверждаете меню на сегодня?\n\nТальятелле с рагу, жаркое с картофелем, пирог с вареньем\n\nОтветьте ДА, чтобы опубликовать, напишите правильный текст, чтобы заменить, или НЕТ, чтобы отменить."
+    ],
+    [
+     "h",
+     "ДА"
+    ],
+    [
+     "o",
+     "Меню на сегодня опубликовано в 11:40: гости будут видеть его до полуночи.\nДля аллергенов меню напишите АЛЛЕРГЕНЫ и текст для цитирования, или НЕТ."
+    ],
+    [
+     "h",
+     "КУХНЯ ЗАКРЫТА"
+    ],
+    [
+     "o",
+     "Готово: до полуночи я буду сообщать гостям, что сегодня брони на ужин не принимаются. Уже открытые запросы остаются. Чтобы открыть снова, напишите КУХНЯ ОТКРЫТА."
+    ]
+   ]
+  }
+ }
+}
