@@ -130,8 +130,8 @@ T = {
         "replies": "{n} réponses incluses",
         "ps": [
             "Chaque unité à partir de la troisième ajoute €4,90 par mois, €25 par saison ou €35 par an, et 60 réponses automatiques par mois aux 150 de base. Avec la Saison (7 mois) et l’Annuel (12 mois), les réponses valent sur toute la période : les mois calmes compensent les mois chargés.",
-            "Les voyageurs ne sont jamais bloqués. Nous vous prévenons à 80% et à 100% ; au-delà, vous pouvez ajouter 300 réponses à €19, uniquement avec votre accord. Aucun prélèvement automatique.",
-            "Pendant la période gratuite, vous avez les réponses mensuelles prévues pour votre nombre d’unités.",
+            "Dépasser les réponses incluses n’interrompt pas les réponses à vos voyageurs. Nous vous prévenons à 80% et à 100% ; au-delà, vous pouvez ajouter 300 réponses à €19, uniquement avec votre accord. Aucun prélèvement automatique.",
+            "Pendant la période gratuite, vous avez les réponses mensuelles prévues pour votre nombre d’unités, et l’assistant répond à 10 nouveaux voyageurs maximum par jour et par hébergement.",
         ],
     },
     "not_e": "Soyons clairs",

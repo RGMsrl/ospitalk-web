@@ -130,8 +130,8 @@ T = {
         "replies": "{n} antwoorden inbegrepen",
         "ps": [
             "Elke eenheid vanaf de derde kost €4,90 per maand, €25 per seizoen of €35 per jaar extra en geeft 60 automatische antwoorden per maand bovenop de 150 van de basis. Bij Seizoen (7 maanden) en Jaar (12 maanden) gelden de antwoorden voor de hele periode, zodat rustige maanden de drukke compenseren.",
-            "Gasten worden nooit geblokkeerd. We waarschuwen je bij 80% en bij 100%; daarna kun je 300 antwoorden toevoegen voor €19, alleen met jouw toestemming. Geen automatische afschrijving.",
-            "Tijdens de gratis periode krijg je de maandelijkse antwoorden die bij je aantal eenheden horen.",
+            "Ook als de inbegrepen antwoorden op zijn, krijgen je gasten gewoon antwoord. We waarschuwen je bij 80% en bij 100%; daarna kun je 300 antwoorden toevoegen voor €19, alleen met jouw toestemming. Geen automatische afschrijving.",
+            "Tijdens de gratis periode krijg je de maandelijkse antwoorden die bij je aantal eenheden horen, en beantwoordt de assistent maximaal 10 nieuwe gasten per dag per accommodatie.",
         ],
     },
     "not_e": "Voor alle duidelijkheid",

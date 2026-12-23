@@ -130,8 +130,8 @@ T = {
         "replies": "odpowiedzi w cenie: {n}",
         "ps": [
             "Każda jednostka od trzeciej wzwyż to dodatkowo €4,90 miesięcznie, €25 za sezon lub €35 rocznie oraz 60 automatycznych odpowiedzi miesięcznie ponad podstawowe 150. W planach Sezon (7 miesięcy) i Roczny (12 miesięcy) odpowiedzi obowiązują na cały okres, więc spokojne miesiące równoważą te pełne.",
-            "Goście nigdy nie są blokowani. Powiadamiamy Cię przy 80% i przy 100%; potem możesz dodać 300 odpowiedzi za €19, tylko za Twoją zgodą. Bez automatycznych obciążeń.",
-            "W okresie bezpłatnym masz miesięczną liczbę odpowiedzi przewidzianą dla Twojej liczby jednostek.",
+            "Przekroczenie liczby odpowiedzi w cenie nie przerywa odpowiadania gościom. Powiadamiamy Cię przy 80% i przy 100%; potem możesz dodać 300 odpowiedzi za €19, tylko za Twoją zgodą. Bez automatycznych obciążeń.",
+            "W okresie bezpłatnym masz miesięczną liczbę odpowiedzi przewidzianą dla Twojej liczby jednostek, a asystent odpowiada maksymalnie 10 nowym gościom dziennie na obiekt.",
         ],
     },
     "not_e": "Mówimy jasno",

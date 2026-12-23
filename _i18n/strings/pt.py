@@ -130,8 +130,8 @@ T = {
         "replies": "{n} respostas incluídas",
         "ps": [
             "Cada unidade a partir da terceira acrescenta €4,90 por mês, €25 por época ou €35 por ano, e 60 respostas automáticas por mês às 150 de base. Com a Época (7 meses) e o Anual (12 meses) as respostas valem para todo o período, e assim os meses calmos compensam os mais cheios.",
-            "Os hóspedes nunca são bloqueados. Avisamos aos 80% e aos 100%; a partir daí pode acrescentar 300 respostas por €19, só com o seu consentimento. Nenhuma cobrança automática.",
-            "Durante o período gratuito tem as respostas mensais previstas para o seu número de unidades.",
+            "Ultrapassar as respostas incluídas não interrompe as respostas aos seus hóspedes. Avisamos aos 80% e aos 100%; a partir daí pode acrescentar 300 respostas por €19, só com o seu consentimento. Nenhuma cobrança automática.",
+            "Durante o período gratuito tem as respostas mensais previstas para o seu número de unidades, e o assistente responde a um máximo de 10 hóspedes novos por dia e por alojamento.",
         ],
     },
     "not_e": "Falando claro",

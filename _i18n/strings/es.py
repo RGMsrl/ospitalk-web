@@ -130,8 +130,8 @@ T = {
         "replies": "{n} respuestas incluidas",
         "ps": [
             "Cada unidad a partir de la tercera añade €4,90 al mes, €25 por temporada o €35 al año, y 60 respuestas automáticas al mes a las 150 de base. Con la Temporada (7 meses) y el Anual (12 meses) las respuestas valen para todo el periodo, así los meses tranquilos compensan los de más trabajo.",
-            "Nunca bloqueamos a los huéspedes. Te avisamos al 80% y al 100%; a partir de ahí puedes añadir 300 respuestas por €19, solo con tu consentimiento. Sin cargos automáticos.",
-            "Durante el periodo gratuito tienes las respuestas mensuales previstas para tu número de unidades.",
+            "Superar las respuestas incluidas no interrumpe las respuestas a tus huéspedes. Te avisamos al 80% y al 100%; a partir de ahí puedes añadir 300 respuestas por €19, solo con tu consentimiento. Sin cargos automáticos.",
+            "Durante el periodo gratuito tienes las respuestas mensuales previstas para tu número de unidades, y el asistente responde a un máximo de 10 huéspedes nuevos al día por alojamiento.",
         ],
     },
     "not_e": "Hablemos claro",

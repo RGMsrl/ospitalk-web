@@ -130,8 +130,8 @@ T = {
         "replies": "{n} Antworten inbegriffen",
         "ps": [
             "Jede Einheit ab der dritten kostet zusätzlich €4,90 im Monat, €25 pro Saison oder €35 im Jahr und bringt 60 automatische Antworten im Monat zu den 150 der Grundmenge. Bei Saison (7 Monate) und Jahrespaket (12 Monate) gelten die Antworten für den gesamten Zeitraum: Ruhige Monate gleichen volle aus.",
-            "Gäste werden nie blockiert. Wir informieren Sie bei 80% und bei 100%; danach können Sie 300 Antworten für €19 hinzufügen, nur mit Ihrer Zustimmung. Keine automatische Abbuchung.",
-            "Im kostenlosen Zeitraum erhalten Sie die monatlichen Antworten für Ihre Zahl an Einheiten.",
+            "Auch wenn die inbegriffenen Antworten aufgebraucht sind, erhalten Ihre Gäste weiter Antworten. Wir informieren Sie bei 80% und bei 100%; danach können Sie 300 Antworten für €19 hinzufügen, nur mit Ihrer Zustimmung. Keine automatische Abbuchung.",
+            "Im kostenlosen Zeitraum erhalten Sie die monatlichen Antworten für Ihre Zahl an Einheiten, und der Assistent antwortet bis zu 10 neuen Gästen pro Tag und Unterkunft.",
         ],
     },
     "not_e": "Klar gesagt",

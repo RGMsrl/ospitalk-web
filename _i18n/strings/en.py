@@ -133,8 +133,8 @@ T = {
         "replies": "{n} replies included",
         "ps": [
             "Each unit beyond the second adds €4,90 a month, €25 a season or €35 a year, and 60 automatic replies a month on top of the basic 150. With Season (7 months) and Annual (12 months) the replies apply to the whole period, so quiet months make up for busy ones.",
-            "Guests are never blocked. We let you know at 80% and at 100%; beyond that, you can add 300 replies for €19, only with your consent. No automatic charges.",
-            "During the free period you get the monthly replies for your number of units.",
+            "Going over the included replies doesn't stop answers to your guests. We let you know at 80% and at 100%; beyond that, you can add 300 replies for €19, only with your consent. No automatic charges.",
+            "During the free period you get the monthly replies for your number of units, and the assistant replies to up to 10 new guests a day per property.",
         ],
     },
     "not_e": "To be clear",
