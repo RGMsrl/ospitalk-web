@@ -48,6 +48,14 @@ CASES = [
     ("llms.txt: stagione e anno scambiati", "llms.txt", "", "€25 a stagione o €35 all'anno", "€35 a stagione o €25 all'anno"),
     ("llms.txt: quota della tabella", "llms.txt", "", "(2730 risposte)", "(2370 risposte)"),
     ("llms.txt: limite della prova", "llms.txt", "", "10 ospiti nuovi", "15 ospiti nuovi"),
+    ("Pagina case vacanza: Stagione senza il limite", "case-vacanza/index.html", "€99",
+     ", prezzo di lancio per le prime 100 strutture", ""),
+    ("Pagina agriturismi giapponese: Stagione senza il limite", "ja/agriturismi/index.html", "€99",
+     "、先着100施設の発売記念価格", ""),
+    ("Scheda prezzi: etichetta senza il limite", "de/index.html", 'id="prezzi"', " · erste 100 Unterkünfte", ""),
+    ("Offerta JSON-LD: Stagione senza il limite", "en/index.html", '"price": "99"',
+     " Launch price for the first 100 properties.", ""),
+    ("llms.txt: Stagione senza il limite", "llms.txt", "€99", " Prezzo di lancio per le prime 100 strutture.", ""),
 ]
 
 

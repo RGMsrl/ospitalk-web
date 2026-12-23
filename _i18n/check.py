@@ -446,6 +446,40 @@ for page, required in REQUIRED.items():
                     err(f"{rel}: prezzi o quote diversi dall'italiano: {here} invece di {there}")
                     break
 
+# La Stagione si vende a questo prezzo solo alle prime 100 strutture: chi legge il prezzo deve leggere anche il limite.
+LAUNCH_LIMIT = {
+    "it": "prime 100 strutture", "en": "first 100 properties", "de": "ersten? 100 Unterkünfte",
+    "fr": "100 premiers hébergements", "es": "primeros 100 alojamientos", "pt": "primeiros 100 alojamentos",
+    "nl": "eerste 100 accommodaties", "pl": "pierwsz(?:e|ych) 100 obiektów", "ru": "первы[ех] 100 объектов",
+    "zh": "前 100 家房源", "ja": "先着100施設",
+}
+SEASON_PRICE = re.compile(re.escape(BASE_PRICES[1]) + r"(?!\d|[.,]\d)")
+OTHER_PRICE = re.compile("|".join(re.escape(p) for p in (BASE_PRICES[0], BASE_PRICES[2])))
+
+
+def check_season_limit(rel, code, blocks):
+    """Il limite va dopo il prezzo e prima di quello del piano seguente: quello della prova gratuita non basta.
+
+    Un prezzo da solo nel suo blocco lo prende dall'etichetta della scheda o dalla descrizione dell'offerta JSON-LD."""
+    n = 0
+    for i, (section, text) in enumerate(blocks):
+        for price in SEASON_PRICE.finditer(text):
+            n += 1
+            after = OTHER_PRICE.split(text[price.end():])[0]
+            if not after.strip():
+                near = blocks[i + 1:i + 6] if section == "json-ld" else blocks[max(i - 2, 0):i]
+                after = " ".join(t for s, t in near if s == section)
+            if not re.search(LAUNCH_LIMIT[code], after):
+                err(f"{rel} [{section}]: Stagione a {BASE_PRICES[1]} senza il limite delle prime 100 strutture: "
+                    f"{text[max(price.start() - 40, 0):price.end() + 50]}")
+    return n
+
+
+n_season = 0
+for rel in sorted(parsed):
+    first = rel.split("/")[0]
+    n_season += check_season_limit(rel, first if first in build.CODES else "it", page_blocks(rel))
+
 # llms.txt: le righe della tabella esatte, poi le stesse frasi e gli stessi prezzi base delle pagine
 llms = (ROOT / "llms.txt").read_text()
 lines = [re.sub(r"\s+", " ", line) for line in llms.splitlines()]
@@ -456,6 +490,7 @@ for label, units in build.UNIT_ROWS:
         err(f"llms.txt: manca la riga «{row}»")
     lines = [line for line in lines if line != row]
 model = commercial_model("llms.txt", "it", [("llms", line) for line in lines])
+n_season += check_season_limit("llms.txt", "it", [("llms", line) for line in lines])
 got = sorted(name for _, found, _, _ in model for name in found)
 if got != sorted(["avviso", "pacchetto", "prova", "risposte", "unità"]):
     err(f"llms.txt: frasi del listino {got}")
@@ -496,6 +531,7 @@ for f in sorted((ROOT / "_i18n" / "strings").glob("*.py")):
 
 print(f"Pagine HTML controllate: {len(pages)} · link interni: {n_links} · pagine con hreflang: {n_hreflang} · URL in sitemap: {len(locs)}")
 print(f"Prezzi e frasi del listino verificati: {n_prices}")
+print(f"Prezzi della Stagione con il limite delle 100 strutture: {n_season}")
 print("Occorrenze dei dati fissi per home:")
 for code, d in facts.items():
     print(f"  {code}: " + ", ".join(f"{k.split('?')[0][-22:]}×{v}" for k, v in d.items()))
