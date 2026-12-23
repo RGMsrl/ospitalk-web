@@ -5,9 +5,13 @@ Uso, dalla radice del repository:  python3 _i18n/build.py
 
 - Le pagine italiane restano scritte a mano (fanno fede): lo script vi aggiunge
   solo hreflang, selettore della lingua e lo script del menu, in modo idempotente.
-- Le pagine /xx/index.html e /xx/{case-vacanza,bnb,affittacamere}/index.html sono
+- Le pagine /xx/index.html e /xx/{case-vacanza,bnb,affittacamere,agriturismi}/index.html sono
   GENERATE da _i18n/strings/xx.py: per cambiarle si modificano le stringhe e si
   rilancia lo script, non l'HTML.
+- Gli esempi di conversazione (_i18n/chats.json, 11 lingue) usano le frasi vere dell'app
+  (chiavi i18n di RGMsrl/ospitalk): se cambiano nell'app si aggiornano lì, non nell'HTML.
+- Prezzi per unità e risposte incluse stanno in PLANS e UNIT_ROWS: la tabella ne deriva e
+  check.py confronta con questi valori anche le pagine italiane.
 - Le pagine legali tradotte (/en, /es, /pt, /de, /fr) sono scritte a mano nel
   <main>; lo script ne rigenera soltanto testata e piè di pagina.
 La cartella _i18n non viene pubblicata da GitHub Pages (inizia con "_").
@@ -40,7 +44,24 @@ LANGS = [
 ]
 CODES = [l[0] for l in LANGS]
 INFO = {l[0]: l for l in LANGS}
-PAGES = ["", "case-vacanza/", "bnb/", "affittacamere/"]
+PAGES = ["", "case-vacanza/", "bnb/", "affittacamere/", "agriturismi/"]
+LASTMOD = "2026-12-23"
+
+# Listino: prezzo fino a 2 unità e aumento per ogni unità oltre la seconda, in centesimi; mesi del periodo.
+PLANS = {"month": (1990, 490, 1), "season": (9900, 2500, 7), "year": (14900, 3500, 12)}
+INCLUDED_UNITS, MONTHLY_REPLIES, EXTRA_UNIT_REPLIES = 2, 150, 60
+UNIT_ROWS = [("1-2", 2), ("3", 3), ("6", 6), ("10", 10)]
+
+
+def euro(cents):
+    return f"€{cents // 100},{cents % 100:02d}" if cents % 100 else f"€{cents // 100}"
+
+
+def plan_values(plan, units):
+    """(prezzo, risposte incluse nel periodo) di un piano per quel numero di unità."""
+    base, extra, months = PLANS[plan]
+    over = max(units - INCLUDED_UNITS, 0)
+    return euro(base + extra * over), (MONTHLY_REPLIES + EXTRA_UNIT_REPLIES * over) * months
 LEGAL = ["termini.html", "privacy.html", "dpa.html"]
 LEGAL_LANGS = ["it", "en", "de", "fr", "es", "pt"]
 # Lingue senza font web (sottoinsieme latin-1): tutto in font di sistema, niente preload.
@@ -116,6 +137,7 @@ def nav(lang, T, page):
             f'<a class="nav-x" href="{path(lang, "case-vacanza/")}"{cur("case-vacanza/")}>{T["nav_cv"]}</a>'
             f'<a class="nav-x" href="{path(lang, "bnb/")}"{cur("bnb/")}>{T["nav_bnb"]}</a>'
             f'<a class="nav-x" href="{path(lang, "affittacamere/")}"{cur("affittacamere/")}>{T["nav_aff"]}</a>'
+            f'<a class="nav-x" href="{path(lang, "agriturismi/")}"{cur("agriturismi/")}>{T["nav_agr"]}</a>'
             f'<a class="nav-x" href="{home}#prezzi">{T["nav_prices"]}</a>'
             f'<a class="nav-x" href="{home}#faq">{T["nav_faq"]}</a>'
             f'<a class="nav-x" href="{LOGIN}">{T["nav_login"]}</a>'
@@ -151,6 +173,7 @@ def footer(lang, T):
             f'{T["register"]}</div>'
             f'<nav class="foot-nav" aria-label="{T["foot_nav_label"]}"><a href="{p}case-vacanza/">{T["nav_cv"]}</a>'
             f'<a href="{p}bnb/">{T["nav_bnb"]}</a><a href="{p}affittacamere/">{T["nav_aff"]}</a>'
+            f'<a href="{p}agriturismi/">{T["nav_agr"]}</a>'
             f'<a href="{p}#prezzi">{T["nav_prices"]}</a><a href="{p}#faq">{T["faq_long"]}</a>'
             f'<a href="{LOGIN}">{T["nav_login"]}</a><a href="/" hreflang="it" lang="it">Italiano</a></nav>'
             f'<div class="footer-links"><a href="mailto:info@ospitalk.it">info@ospitalk.it</a><br>'
@@ -246,8 +269,9 @@ def home(lang, T):
     u = url(lang, "")
     L = T["ld"]
     offers = []
-    for (name, desc), price, unit in zip(L["offers"], ["0", "99", "149", "19.90"], [False, False, False, True]):
-        offers.append({"@type": "Offer", "name": name, "price": price, "priceCurrency": "EUR", "description": desc,
+    tail = ["", *[" " + T["v_prices_tail"]] * 3]
+    for (name, desc), more, price, unit in zip(L["offers"], tail, ["0", "99", "149", "19.90"], [False, False, False, True]):
+        offers.append({"@type": "Offer", "name": name, "price": price, "priceCurrency": "EUR", "description": desc + more,
                        "url": u + "#prezzi", "priceSpecification": price_spec(price, unit)})
     ld = {"@context": "https://schema.org", "@graph": [
         ORG,
@@ -324,7 +348,7 @@ def home(lang, T):
   <section class="band"><div class="wrap"><div class="sec-head"><p class="eyebrow">{T["e3"]}</p><h2>{T["h2_3"]}</h2></div><div class="features">{feats}
   </div></div></section>
 
-  <section><div class="wrap"><div class="sec-head"><p class="eyebrow">{T["e4"]}</p><h2>{T["h2_4"]}</h2><p class="lead">{T["lead_4"]}</p></div><div class="keyrack">{keys}
+  <section><div class="wrap"><div class="sec-head"><p class="eyebrow">{T["e4"]}</p><h2>{T["h2_4"]}</h2><p class="lead">{T["lead_4"]}</p></div><div class="keyrack keyrack-4">{keys}
   </div></div></section>
 
   <section id="prezzi"><div class="wrap"><div class="sec-head"><p class="eyebrow">{T["nav_prices"]}</p><h2>{P["h2"]}</h2><p class="lead"><strong>{T["offer"]}</strong> {P["lead"]}</p></div>
@@ -333,8 +357,11 @@ def home(lang, T):
       <article class="price"><h3>{P["annual"]}</h3><p class="amount">€149</p><p>{P["annual_p"]}</p></article>
       <article class="price"><h3>{P["monthly"]}</h3><p class="amount">€19,90<span>{P["per_month"]}</span></p><p>{P["monthly_p"]}</p></article>
     </div>
+    {units_table(T)}
     <p class="price-note">{f(P["note"])}</p>
   </div></section>
+
+  {not_section(T, "band")}
 
   <section class="welcome-sec"><div class="wrap welcome">
     <div class="welcome-card"><span class="label">{T["w_label"]}</span><h2>{T["w_h2"]}</h2><p>{T["w_p"]}</p><p>{btn(T)}</p></div>
@@ -356,8 +383,61 @@ def home(lang, T):
 
 # ---------------------------------------------------------------- pagine per tipo di struttura
 
+def units_table(T):
+    U = T["units"]
+    head_cells = "".join(f'<th scope="col">{x}</th>' for x in U["th"])
+    rows = ""
+    for label, units in UNIT_ROWS:
+        cells = ""
+        for plan in PLANS:
+            price, replies = plan_values(plan, units)
+            cells += f'<td><strong>{price}</strong><span>{U["replies"].format(n=replies)}</span></td>'
+        rows += f'\n        <tr><th scope="row">{label}</th>{cells}</tr>'
+    notes = "".join(f"<p>{x}</p>" for x in U["ps"])
+    return f"""<div class="units"><h3>{U["h3"]}</h3><p>{U["p"]}</p>
+      <div class="table-scroll" role="region" aria-label="{U["h3"]}" tabindex="0"><table class="units-table"><thead><tr>{head_cells}</tr></thead><tbody>{rows}
+      </tbody></table></div>
+      {notes}</div>"""
+
+
+def not_section(T, cls):
+    items = "".join(f"\n      <li>{x}</li>" for x in T["not_li"])
+    return (f'<section class="{cls}"><div class="wrap"><div class="sec-head"><p class="eyebrow">{T["not_e"]}</p>'
+            f'<h2>{T["not_h2"]}</h2><p class="lead">{T["not_lead"]}</p></div><ul class="not-list">{items}\n    </ul></div></section>')
+
+
+# Funzioni comuni (chiavi di T["does"]) mostrate in ogni pagina, con la loro icona.
+DOES = {"case-vacanza/": ["codes", "link", "arrivals", "today"],
+        "bnb/": ["rooms", "breakfast", "requests", "team", "arrivals", "today"],
+        "affittacamere/": ["rooms", "room_codes", "self_checkin", "team", "nights", "today"],
+        "agriturismi/": ["rooms", "team", "arrivals", "today"]}
+DOES_ICONS = {"codes": "key", "link": "chat", "arrivals": "clock", "today": "check", "rooms": "bed", "breakfast": "cup",
+              "requests": "cloche", "team": "handoff", "room_codes": "key", "self_checkin": "door", "nights": "moon"}
+CHAT_CLASS = {"g": "msg-guest", "o": "msg-auto", "h": "msg-host", "c": "msg-auto", "k": "msg-host"}
+
+
+def does_section(T, page):
+    items = "".join(f'\n    <div class="feature">{ico(DOES_ICONS[k])}<h3>{T["does"][k][0]}</h3><p>{T["does"][k][1]}</p></div>'
+                    for k in DOES[page])
+    return (f'<section class="band"><div class="wrap"><span class="eyebrow">{T["does_e"]}</span><h2>{T["does_h2"]}</h2>'
+            f'<div class="features">{items}\n  </div></div></section>')
+
+
+def chat_section(lang, T, page):
+    """Due conversazioni d'esempio: ospite↔Ospitalk e host↔Ospitalk, con le frasi vere dell'app."""
+    talks = json.loads((ROOT / "_i18n" / "chats.json").read_text())[lang][page]
+    out = ""
+    for side in ("guest", "host"):
+        lines = "".join(
+            f'\n        <li class="msg {CHAT_CLASS[who]}"><span class="who">{T["chat_who"][who]}</span>'
+            f'{html.escape(re.sub(r"\n+", chr(10), text), quote=False).replace(chr(10), "<br>")}</li>' for who, text in talks[side])
+        out += (f'\n    <div><h3>{T["chat_" + side]}</h3><ol class="trail" aria-label="{T["chat_" + side]}">{lines}\n      </ol></div>')
+    return (f'<section><div class="wrap"><span class="eyebrow">{T["chat_e"]}</span><h2>{T["chat_h2"]}</h2>'
+            f'<div class="chats">{out}\n  </div></div></section>')
+
+
 VERTICAL_ICONS = {"case-vacanza/": ["wifi", "bin", "pin", "suitcase"], "bnb/": ["clock", "bed", "cup", "map"],
-                  "affittacamere/": ["door", "linen", "moon", "handoff"]}
+                  "affittacamere/": ["door", "linen", "moon", "handoff"], "agriturismi/": ["bed", "suitcase", "cloche", "map"]}
 
 
 def vertical(lang, T, page):
@@ -386,8 +466,11 @@ def vertical(lang, T, page):
   </div></div></section>
   <section><div class="wrap"><span class="eyebrow">{V["e2"]}</span><h2>{V["h2_2"]}</h2><div class="features">{feats}
   </div></div></section>
+  {does_section(T, page)}
+  {chat_section(lang, T, page)}
   <section class="band"><div class="wrap narrow"><span class="eyebrow">{V["e3"]}</span><h2>{V["h2_3"]}</h2>{s3}</div></section>
   <section><div class="wrap narrow"><span class="eyebrow">{T["e_privacy"]}</span><h2>{V["h2_4"]}</h2>{s4}<p>{f(T["v_cin"])}</p><p>{V["prices_p"]} {T["v_prices_tail"]} <a class="text-link" href="{prefix(lang)}#prezzi">{T["prices_link"]}</a></p></div></section>
+  {not_section(T, "band")}
   <section class="final-cta"><div class="wrap"><div class="bigtag"><div><p class="eyebrow">{T["e_start"]}</p><h2>{V["cta_h2"]}</h2><p class="lead">{V["cta_lead"]}</p>{btn(T)}<div class="related" aria-label="{T["related_label"]}">{related}</div></div>{qr(T)}</div></div></section>
 </main>
 """
@@ -442,7 +525,7 @@ def sitemap():
         alts = "".join(f'\n    <xhtml:link rel="alternate" hreflang="{hl}" href="{url(code, page)}"/>' for code, hl, *_ in LANGS)
         alts += f'\n    <xhtml:link rel="alternate" hreflang="x-default" href="{url("it", page)}"/>'
         for code in CODES:
-            out.append(f"  <url>\n    <loc>{url(code, page)}</loc>\n    <lastmod>2026-11-20</lastmod>{alts}\n  </url>")
+            out.append(f"  <url>\n    <loc>{url(code, page)}</loc>\n    <lastmod>{LASTMOD}</lastmod>{alts}\n  </url>")
     for page in ("guida-cin/", "welcome-book-digitale/"):
         m = re.search(r"<loc>%s</loc>\s*<lastmod>([^<]+)</lastmod>" % re.escape(url("it", page)), old)
         lastmod = m.group(1) if m else "2026-11-20"
